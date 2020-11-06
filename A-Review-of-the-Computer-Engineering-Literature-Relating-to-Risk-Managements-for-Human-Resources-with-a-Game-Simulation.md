@@ -58,6 +58,7 @@ Recruitment Process (Out-Of-Institution) Process Steps:
 * Step 9. Conducting a health check
 * Step 10. Determination of the most suitable candidate
 * Step 11. Reporting results to candidates (positive and negative)
+
 Threat: Incorrect/incomplete identification of the characteristics required for the position
 This threat can cause the following risks:
 Loss of productivity on the business process due to lack of hiring the right candidate for the position
