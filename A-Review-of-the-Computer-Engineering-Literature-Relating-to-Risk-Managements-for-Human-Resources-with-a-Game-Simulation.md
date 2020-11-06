@@ -1,32 +1,17 @@
 [The Document Link is:](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/Literature%20Review.pages)
 
 
-Content
+**A Review of the Computer Engineering Literature Relating to Risk Managements for Human Resources with a Game Simulation **
 
-Abstract	2
-ÖZ	2
-1. Introduction	2
-2.Sample Scenario on Risks	3
-3.Related Works  and Research Papers About Hiring Risk Management	5
-3.1 Related Works	5
-3.2 Research Papers	6
-Conclusion	6
-References	6
+**Abstract**
 
-
-
-
-
-
-
-A Review of the Computer Engineering Literature Relating to Risk Managements for Human Resources with a Game Simulation 
-
-Abstract
 Today, the importance of risk control for business is increasing. Employers and employees want to minimize this risk by making all kinds of savings and making the right decisions. To achieve this, it is through the realization of a good learning period, and the methods learned are permanent. This project aims to predict the risks encountered in today's business purchases to learn what to do when faced with risks, and to develop a simulation that allows this training process to be learned not by the old methods, but by newer and more impressive methods in the modern world.  This paper describes what to do in the simulation. In order to mention the work done in the sequel the risks that may be encountered in risk control and the solutions produced depending on them will be mentioned.
 
-ÖZ
+**ÖZ**
+
 Bugün, risk kontrolünün işletmeler için önemi artmaktadır. İşverenler ve çalışanlar, her türlü tasarrufu yaparak ve doğru kararları vererek bu riski en aza indirmek isterler . Bu projenin amacı, bugünün iş alımlarında karşılaşılan riskleri tahmin etmek, risklerle karşı karşıya kaldıklarında ne yapılması gerektiğini öğrenmek ve bu eğitim sürecinin eski yöntemlerle değil, modern dünyadaki daha yeni ve daha etkileyici yöntemlerle öğrenilmesini sağlayan bir simülasyon geliştirmektir. Bu makale simülasyonda ne yapılması gerektiğini açıklar. Devamında, risk kontrolünde karşılaşılabilecek riskler ve bunlara bağlı olarak üretilen çözümlerden bahsedilecektir. 
-1. Introduction
+
+**1. Introduction**
 
 A game simulation attempts to repeat various activities from the real world within the sort of a game for various purposes like training, analysis, or prediction. [1] The purpose of simulations is to make sure that the human brain is combined with technology and experienced as a fiction, considering the events which will take an extended time for people to understand . 
 
@@ -36,7 +21,7 @@ In this project, our priority is to guide the user by simulating a game so as to
 
 As a result, this project involves a human resources recruitment process to avoid these risks.
 
-2.Sample Scenario on Risks
+**2.Sample Scenario on Risks**
 
 Today, various problems are encountered in business purchases. It can be human, or it can be due to different devices or environmental factors. In order for these problems to be more understandable, we can go through a specific scenario.
 
@@ -90,9 +75,9 @@ A review of the characteristics of high-performing people who have previously se
 
 Thanks to the simulations, travel fees to be paid for job interviews were reduced, and companies had more gains than losses, as they found candidates who work much more efficiently.
 
-3.Related Works  and Research Papers About Recurring  Risk Management 
-	
-3.1 Related Works
+**3.Related Works  and Research Papers About Recurring  Risk Management **
+
+**3.1 Related Works**
 
 Today, countless companies provide training to their candidates with vr simulation projects and thus contribute to their development.  More than one brand has started to use simulation games to make it more fun in the recruitment process.To give an example, we can talk about 2 large companies.  Firstly, Commonwealth Bank of Australia is one of these companies and uses VR to test a candidate's decision-making skills.  CBA’s Virtual Reality Candidate Experience lets candidates encounter the kind of projects employees have to manage and tests their ability to make agile, smart determinations. Secondly, Jet.com is an American e-commerce company that sells a wide range of products to customers all around the world. The company utilizes virtual reality in recruitment by allowing potential candidates to observe the corporate culture, office space as well as even getting a taste of the company's celebrations. This provides candidates an insight into the potential workplace they may be employed at before deciding if the environment suits them or not. [4]
 3.2 Research Papers
@@ -105,7 +90,7 @@ In the business world of this day, threats that may occur during hiring lead to 
 In addition, the role of a game-based simulation in the risk management process, its benefits and purpose of use are described in a variety of topics.
 
 
-References
+**References**
 [1] Simulation definition, https://en.wikipedia.org/wiki/Simulation_video_game
 
 [2] Requirement Definition, https://en.wikipedia.org/wiki/Recruitment
