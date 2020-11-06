@@ -37,27 +37,27 @@ In the second method, a random risk occurs in the user's area (selected from the
 
 Second Assumption:
 
-1.There are more than one user in this scenario.
+* There are more than one user in this scenario.
 
-2.Users observe the implementation of the activity in the process step.
+* Users observe the implementation of the activity in the process step.
 
-3.Risks in the risk pool occur during the execution of the activity. (E.g. flexible working required-bypassing the out-of-town travel criteria)
+* 3.Risks in the risk pool occur during the execution of the activity. (E.g. flexible working required-bypassing the out-of-town travel criteria)
 
-4.Users interfere with risks through control activities. With proper control activities, the risk is eliminated. They earn points as a team.
+* 4.Users interfere with risks through control activities. With proper control activities, the risk is eliminated. They earn points as a team.
 
 Recruitment Process (Out-Of-Institution) Process Steps:
 
-Step 1. Determination of the necessary characteristics for the position
-Step 2. Preparation of position announcement
-Step 3. The receipt of applications
-Step 4. Evaluation of applications
-Step 5. Determination of suitable candidates and calling candidates for interview
-Step 6. Conducting psychotechnical tests
-Step 7. Conducting an interview (can be worked as a separate business process)
-Step 8. Reference research
-Step 9. Conducting a health check
-Step 10. Determination of the most suitable candidate
-Step 11. Reporting results to candidates (positive and negative)
+* Step 1. Determination of the necessary characteristics for the position
+* Step 2. Preparation of position announcement
+* Step 3. The receipt of applications
+* Step 4. Evaluation of applications
+* Step 5. Determination of suitable candidates and calling candidates for interview
+* Step 6. Conducting psychotechnical tests
+* Step 7. Conducting an interview (can be worked as a separate business process)
+* Step 8. Reference research
+* Step 9. Conducting a health check
+* Step 10. Determination of the most suitable candidate
+* Step 11. Reporting results to candidates (positive and negative)
 Threat: Incorrect/incomplete identification of the characteristics required for the position
 This threat can cause the following risks:
 Loss of productivity on the business process due to lack of hiring the right candidate for the position
