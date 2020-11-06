@@ -1,4 +1,4 @@
-Risk Managements for Human Resources with a Game Simulation 
+### Risk Managements for Human Resources with a Game Simulation 
 
 Group Members:
 Dilan ÇELEBİ
