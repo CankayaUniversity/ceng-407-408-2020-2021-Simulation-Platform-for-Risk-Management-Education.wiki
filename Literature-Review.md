@@ -80,8 +80,7 @@ A review of the characteristics of high-performing people who have previously se
 
 Thanks to the simulations, travel fees to be paid for job interviews were reduced, and companies had more gains than losses, as they found candidates who work much more efficiently.
 
-## **3.Related Works  and Research Papers About Recurring  Risk Management **
-
+## **3.Related Works  and Research Papers About Recurring  Risk Management**
 ## **3.1 Related Works**
 
 Today, countless companies provide training to their candidates with vr simulation projects and thus contribute to their development.  More than one brand has started to use simulation games to make it more fun in the recruitment process.To give an example, we can talk about 2 large companies.  Firstly, Commonwealth Bank of Australia is one of these companies and uses VR to test a candidate's decision-making skills.  CBA’s Virtual Reality Candidate Experience lets candidates encounter the kind of projects employees have to manage and tests their ability to make agile, smart determinations. Secondly, Jet.com is an American e-commerce company that sells a wide range of products to customers all around the world. The company utilizes virtual reality in recruitment by allowing potential candidates to observe the corporate culture, office space as well as even getting a taste of the company's celebrations. This provides candidates an insight into the potential workplace they may be employed at before deciding if the environment suits them or not. [4]
