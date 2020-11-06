@@ -21,7 +21,7 @@ In this project, our priority is to guide the user by simulating a game so as to
 
 As a result, this project involves a human resources recruitment process to avoid these risks.
 
-**2.Sample Scenario on Risks**
+## **2.Sample Scenario on Risks**
 
 Today, various problems are encountered in business purchases. It can be human, or it can be due to different devices or environmental factors. In order for these problems to be more understandable, we can go through a specific scenario.
 
@@ -60,14 +60,18 @@ Recruitment Process (Out-Of-Institution) Process Steps:
 * Step 11. Reporting results to candidates (positive and negative)
 
 Threat: Incorrect/incomplete identification of the characteristics required for the position
+
 This threat can cause the following risks:
+
 Loss of productivity on the business process due to lack of hiring the right candidate for the position
 Failure to get enough applications for the position
 Loss of business continuity due to prolonged recruitment process
 Waste of time due to prolonged recruitment process
 Cost loss due to prolonged recruitment process
+
 As can be seen from the above articles, a threat can cause multiple risks and lead to various losses. In the ongoing section, it is mentioned what solutions can be introduced to such risks and threats.
 Control:
+
 Interview with the relevant unit manager about position requirements
 Update if the task description for the position needs to be reviewed
 Investigation of current developments related to the position
