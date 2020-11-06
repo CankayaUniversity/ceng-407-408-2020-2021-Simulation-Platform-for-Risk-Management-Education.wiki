@@ -1,7 +1,7 @@
 [The Document Link is:](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/Literature%20Review.pages)
 
 
-**A Review of the Computer Engineering Literature Relating to Risk Managements for Human Resources with a Game Simulation **
+**A Review of the Computer Engineering Literature Relating to Risk Managements for Human Resources with a Game Simulation** 
 
 **Abstract**
 
@@ -80,17 +80,21 @@ Thanks to the simulations, travel fees to be paid for job interviews were reduce
 **3.1 Related Works**
 
 Today, countless companies provide training to their candidates with vr simulation projects and thus contribute to their development.  More than one brand has started to use simulation games to make it more fun in the recruitment process.To give an example, we can talk about 2 large companies.  Firstly, Commonwealth Bank of Australia is one of these companies and uses VR to test a candidate's decision-making skills.  CBA’s Virtual Reality Candidate Experience lets candidates encounter the kind of projects employees have to manage and tests their ability to make agile, smart determinations. Secondly, Jet.com is an American e-commerce company that sells a wide range of products to customers all around the world. The company utilizes virtual reality in recruitment by allowing potential candidates to observe the corporate culture, office space as well as even getting a taste of the company's celebrations. This provides candidates an insight into the potential workplace they may be employed at before deciding if the environment suits them or not. [4]
-3.2 Research Papers
+
+**3.2 Research Papers**
+
 These days, many projects and research related to risk management are carried out. Due to the developing and changing world conditions, simulations that provide remote access provide a lot of convenience for companies.
 Field Educator's simulation project to eliminate job interview pressure on students is a good example of these projects. In the project, it was assumed that most students could not experience a job interview before graduating, which is quite common today. The aim of the project is to enable students to experience a job interview through simulation.
 According to the experience gained by students, it is aimed to be able to predict any risk that they will experience during a job interview, preventing situations that may reduce the student's performance in the eyes of the employer, such as anxiety.
 
-Conclusion
+**Conclusion**
+
 In the business world of this day, threats that may occur during hiring lead to risks that lead to losses. This situation is increasing the importance of risk management. In this paper, the methods for resolving these risks are described and an example of a scenario on this topic was given also has mentioned other studies related to the risk management applications.
 In addition, the role of a game-based simulation in the risk management process, its benefits and purpose of use are described in a variety of topics.
 
 
 **References**
+
 [1] Simulation definition, https://en.wikipedia.org/wiki/Simulation_video_game
 
 [2] Requirement Definition, https://en.wikipedia.org/wiki/Recruitment
