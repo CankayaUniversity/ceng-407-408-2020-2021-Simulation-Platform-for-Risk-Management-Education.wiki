@@ -369,8 +369,6 @@ Diagram:
 
 _Figure 4 :Employee  Profile Use Case Diagram_
 
-
-	
 _Figure 5: Admin Profile Case Diagram_ 
 
 _Figure 6: Admin-teams profile setting case diagram_
@@ -422,22 +420,34 @@ The teams profile diagram ( Figure 6) shows the teams management setting panel. 
 **Step by Step Description:**
 
 1. If the admin clicks on the edit the team button, the simulation will open a new panel that includes the teams and after choosing the team, the unenrolled participant and enrolled participant panel will be opened.
+
 2. If admin clicks on the  unenrolled participant button, simulation will open the participant list and the selected user will be removed from the list.
+
 3. If admin clicks on the  enrolled participant button, simulation will open the participant list and the selected user will be added from the list.
+
 4. If the admin clicks on the create new team button, the simulation will open a new panel that includes the participants and after choosing the participants, the team will be created.
+
 5. If the admin clicks on the delete the team button, the simulation will open a new panel that includes the teams and after choosing the team, the team will be deleted.
+
 6. If the admin clicks on the see the teams’ scores button, the simulation will open a new panel that includes the teams and their scores next to them as a list.
+
 7. If the  admin clicks on the exit button, the admin will be back to the profile management page.
+
 
 ### **3.2.4 Training Mode Use Case:**
 
 Buttons:
 
 Displaying Score
+
 Display Options	
+
 Take Quiz
+
 Answer Questions
+
 Skip Training
+
 Exit
 
 
@@ -468,10 +478,15 @@ If the  employee clicks on the exit button, the employee will log out and the lo
 Buttons:
 
  Scenario
+
  Displaying Score
+
  Display Options
+
  Chat Box
+
  Move
+
  Take Quiz
 
 
