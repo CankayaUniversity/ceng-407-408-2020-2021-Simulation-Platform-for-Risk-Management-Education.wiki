@@ -500,7 +500,7 @@ Buttons:
 
 Diagram:
 
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/office%20mode1.PNG)
 _Figure 7: Office Use Case_
 
 
