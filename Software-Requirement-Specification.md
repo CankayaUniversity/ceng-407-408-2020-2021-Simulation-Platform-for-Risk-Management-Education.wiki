@@ -590,34 +590,34 @@ Video Output: HDMI 1.4, DisplayPort 1.2 or newer
 USB port:1x USB 2.0 or better port 
 Operating System: Windows 10 (64-bit), Ubuntu 16.10 equivalent operating systems or better versions
 
-## **3.4 Software System attributes **
+## **3.4 Software System attributes**
 
-# **3.4.2 Portability**
+### **3.4.2 Portability**
 
 This simulation was designed using Unreal Engine 4. 
 This project can run on all types of computer platforms, including Windows, Linux and MAC. 
 This project works in harmony with virtual reality glasses such as Samsung Gear VR,Sony Playstation VR and Oculus Rift.
 
-# **3.4.3 Performance**
+### **3.4.3 Performance**
 
 Objects, which are not seen by the user, should not be rendered until the user sees the object.
 Animations of objects should not be executed until the user sees the object.
 
-# **3.4.4 Usability**
+### **3.4.4 Usability**
 
 Each quiz in training mode has 3 questions and their scores seen after choice has been made.
 Each question in the quizzes has 4 choices.
 When the user has scored under 50 points, an error message, which explains the reason why the user had that point, should be displayed.
 
-# **3.4.5 Adaptability** 
+### **3.4.5 Adaptability** 
 
 After each new assignment, we need to save the results and make changes in the database because the scores of the people are important for evaluation.
 
-# **3.4.6 Scalability**
+### **3.4.6 Scalability**
 
 According to the teams assigned by the administrator, the application can be used simultaneously by more than one person.
 
-## **3.5 Safety Requirement**
+### **3.5 Safety Requirement**
 
 VR glasses can lead to various problems in long term use. Therefore, the duration of use should not be ignored. VR glasses can sometimes lead to various side effects. The effects it “ gives'' are usually the effects that arise from the general effects of using glasses and show temporary properties. These are explained in the form of fatigue, ligament pain and nausea. In order to avoid damage to the glasses, it is necessary to pay close attention to the design and technology of the device. Both the image quality and the transitions of the images should be well adjusted and selected so as not to harm the eye. Because the image is three-dimensional, if there are no quality glasses, the eye has to make an effort to sharpen the image. The point to be noted is that in addition; when using VR glasses, there should be no objects that can be broken around.
 
