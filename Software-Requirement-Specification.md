@@ -146,7 +146,7 @@ In our simulation project, there are three modes: training ,office mode and offi
  In Office mode, the user encounters questions selected from the question pool. The user tries to find the correct answers to these questions. The application user moves to the stage where they can perform their duties by going step by step on the recruitment process steps. After this part, the user is subjected to two different methods. The user encounters risks and hazards appropriate to the steps he or she has experienced in previous steps. By finding the correct control stage suitable for these risks and dangers, the user tries to get points. In the second method, a risk occurs at the stage in which the user is concerned. The user is asked questions to prevent this risk, and the user tries to eliminate the risk by answering these questions correctly.
 In Office team mode, the simulation has the same steps and features with office mode and moreover it is the mode where the employees play together as an extra to the office mode.
 
-# **2.1.1 Development Methodology**
+### **2.1.1 Development Methodology**
 
 For developing the project, we have planned to use a Waterfall development methodology where stakeholders and our advisor requirements are gathered at the beginning of the project. This methodology is used for long-term and structured projects because requirements  have already been determined, the product has been defined, and the resources to be used are specified already. 
 There are some advantages of a Waterfall that is one of the easiest models to manage, because of its nature, each phase is already defined and has terminated. It relies on teams following a sequence of steps. Before the next steps of development, each step must be done.  For our project, another benefit is that when the product is ready, the product can be delivered to the user without any changes.
@@ -332,7 +332,9 @@ See the team score that were enrolled
 See the teams
 
 Exit 
+
 ----------------------------------------------------------------------------------
+
 For Admin profile: (Figure 5)
 
 Teams (This button is explained in detail in the Figure6/Admin-team profile case.)
@@ -348,6 +350,7 @@ See all the score of the Participants
 Edit
 
 Exit
+
 -----------------------------------------------------------------------------------
 For admin-teams profile: (Figure 6)
 
@@ -525,15 +528,24 @@ If the  employee clicks on the exit button, the employee will log out and the lo
 
 Buttons:
 
- Scenario
+Scenario
+
 Take Quiz
+
 Displaying Score
+
 Display Options
+
 Chat Box
+
 Next
+
 Restart
+
 Displaying Own Score
+
 Displaying Team Members Score
+
 Exit
 
 
