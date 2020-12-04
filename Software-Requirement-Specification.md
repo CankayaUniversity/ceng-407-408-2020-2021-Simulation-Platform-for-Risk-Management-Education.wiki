@@ -112,7 +112,7 @@ This project aims to teach risk management to employees and interested parties t
 
 The main reason for creating this document is to explain the HR Risk Management System simulation with Virtual Reality Simulation. This project aims to develop an experiential learning method for business actors in risk management and increase the effectiveness and efficiency of corporate education. With this document, the purpose ,needs and solutions produced in response to these needs are explained in detail and clearly. 
 
-## **1.3 Scope of Project **
+## **1.3 Scope of Project**
 This paper aims to clearly explain the project HR Simulation Platform for Risk Management Education Project. It basically includes the requirements for managing the personal data and scores received by users, controlling authentication and authorization mechanisms, and evaluating human resource employees’ performance. 
 In this platform, employee and admin can be able to login to the system with his/her username and password. A score is created based on the points received.
 In addition, the simulation has a team mode, with the team mode, it is aimed that the teams come together over the risks. As a result, each team gets a score.
@@ -137,7 +137,7 @@ Fundamentally, this document begins with a brief description of the problems.  A
 
 # **2.Overall Description**
 
-	The general description of our project can be expressed as creating and managing VR simulation, developing a clear user interface to make the simulation understandable, logging in from the website to become a member, and providing an authentication mechanism to perform the above-mentioned tasks securely.
+The general description of our project can be expressed as creating and managing VR simulation, developing a clear user interface to make the simulation understandable, logging in from the website to become a member, and providing an authentication mechanism to perform the above-mentioned tasks securely.
 
 ## **2.1 Product Perspective**
 
@@ -149,7 +149,7 @@ In Office team mode, the simulation has the same steps and features with office 
 # **2.1.1 Development Methodology**
 
 For developing the project, we have planned to use a Waterfall development methodology where stakeholders and our advisor requirements are gathered at the beginning of the project. This methodology is used for long-term and structured projects because requirements  have already been determined, the product has been defined, and the resources to be used are specified already. 
-	There are some advantages of a Waterfall that is one of the easiest models to manage, because of its nature, each phase is already defined and has terminated. It relies on teams following a sequence of steps. Before the next steps of development, each step must be done.  For our project, another benefit is that when the product is ready, the product can be delivered to the user without any changes.
+There are some advantages of a Waterfall that is one of the easiest models to manage, because of its nature, each phase is already defined and has terminated. It relies on teams following a sequence of steps. Before the next steps of development, each step must be done.  For our project, another benefit is that when the product is ready, the product can be delivered to the user without any changes.
 
 ## **2.2 User Characteristics**
 
@@ -160,6 +160,7 @@ Since the simulation language is Turkish, employees should understand and read t
 Employees should know the basic level of computer usage.
 
 ### **2.2.2 Admin**
+
 Admin must be an employee in the department of HR.
 Since the simulation language is Turkish, the admin should understand and read the Turkish language.
 Admin must have the ability to add, remove and edit employees to the system.
@@ -172,7 +173,7 @@ Teams must consist of HR elements.
 
 ## **2.3 Product Functions**
 
-	HR VR Simulation Platform for Risk Management Education implements functions required to meet the desired properties. All of these functions are necessary for the system to work regularly.
+HR VR Simulation Platform for Risk Management Education implements functions required to meet the desired properties. All of these functions are necessary for the system to work regularly.
 
 ### **2.3.1 Authentication and Authorization**
 
@@ -203,7 +204,6 @@ This section specifies hardware, software, or database items that a system or co
 ### **3.1.1 User Interfaces**
 
 Whole of the users will see the same page when they enter the simulation. On this page, the user enters the password and username.
-
 Later on authentication, users will see the interface. This interface includes different tabs according to their role types. These tabs can be named as; Personal Data Tab, Add New User Tab, Manager Tab, Users List Tab and Arrange Roles Tab. These tabs can be explained in detail as:
 
 **_Figure 1 : Login screen_**
