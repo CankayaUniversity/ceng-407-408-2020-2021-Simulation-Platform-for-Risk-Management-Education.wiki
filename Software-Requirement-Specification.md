@@ -9,8 +9,8 @@
 ## _**Dilan ÇELEBİ-201611011**_
 
 
-__****Content
-
+__**Content
+**
 1.Introduction	4
 
 1.1 Problem Definition	4
