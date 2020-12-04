@@ -1,6 +1,6 @@
-### _**Software Requirement Specification**_
+# _**Software Requirement Specification**_
 
-### _**Çankaya University**_
+# _**Çankaya University**_
 
 
 
@@ -58,7 +58,7 @@ Content
 4.References	22
 
 
-### **1.Introduction**
+# **1.Introduction**
 
 ## **1.1 Problem Definition**
 
@@ -67,7 +67,8 @@ Learning methods used in risk management today are limited to traditional method
 
 This project aims to teach risk management to employees and interested parties through a simulation platform using innovative and modern methods. 
 
-**## 1.2 Purpose**
+## **1.2 Purpose**
+
 The main reason for creating this document is to explain the HR Risk Management System simulation with Virtual Reality Simulation. This project aims to develop an experiential learning method for business actors in risk management and increase the effectiveness and efficiency of corporate education. With this document, the purpose ,needs and solutions produced in response to these needs are explained in detail and clearly. 
 
 ## **1.3 Scope of Project **
@@ -84,60 +85,73 @@ Admin: Administrator
 HR Employees: Human Resource Employees
 
 ## **1.5 References **
+
  [1] IEEE Std 830-1998: IEEE Recommended Practice for Software Requirements Specifications. [Online]“http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SRS-ieee-830-1998.pdf” 
 
 ## **1.6 Overview of the document**
+
 This SRS document has been arranged so that every user working in the human resources department can easily understand and use the HR VR Simulation Platform for Risk Management Education.
 
 Fundamentally, this document begins with a brief description of the problems.  After that, it proceeds with the specific solutions that we proposed. Furthermore, the diagrams of our solutions to visualize the solutions and the system fairly, non-functional and functional requirements, external interface requirements, limitations that may be encountered while developing software or hardware that may be insufficient,  the relationship between admin and HR employees.
 
-### **2.Overall Description**
+# **2.Overall Description**
+
 	The general description of our project can be expressed as creating and managing VR simulation, developing a clear user interface to make the simulation understandable, logging in from the website to become a member, and providing an authentication mechanism to perform the above-mentioned tasks securely.
+
 ## **2.1 Product Perspective**
+
 The aim of this project is to train employees working in the HR department of companies against possible risks through a VR simulation.
 In our simulation project, there are three modes: training ,office mode and office team mode. It is intended to clearly explain to the user how to use the simulation with training mode.
  In Office mode, the user encounters questions selected from the question pool. The user tries to find the correct answers to these questions. The application user moves to the stage where they can perform their duties by going step by step on the recruitment process steps. After this part, the user is subjected to two different methods. The user encounters risks and hazards appropriate to the steps he or she has experienced in previous steps. By finding the correct control stage suitable for these risks and dangers, the user tries to get points. In the second method, a risk occurs at the stage in which the user is concerned. The user is asked questions to prevent this risk, and the user tries to eliminate the risk by answering these questions correctly.
 In Office team mode, the simulation has the same steps and features with office mode and moreover it is the mode where the employees play together as an extra to the office mode.
 
-## **2.1.1 Development Methodology**
+# **2.1.1 Development Methodology**
+
 For developing the project, we have planned to use a Waterfall development methodology where stakeholders and our advisor requirements are gathered at the beginning of the project. This methodology is used for long-term and structured projects because requirements  have already been determined, the product has been defined, and the resources to be used are specified already. 
 	There are some advantages of a Waterfall that is one of the easiest models to manage, because of its nature, each phase is already defined and has terminated. It relies on teams following a sequence of steps. Before the next steps of development, each step must be done.  For our project, another benefit is that when the product is ready, the product can be delivered to the user without any changes.
+
 ## **2.2 User Characteristics**
-## **2.2.1 HR Employees**
+
+### **2.2.1 HR Employees**
+
 Employees must be an employee in the department of HR.
 Since the simulation language is Turkish, employees should understand and read the Turkish language.
 Employees should know the basic level of computer usage.
 
-## **2.2.2 Admin**
+### **2.2.2 Admin**
 Admin must be an employee in the department of HR.
 Since the simulation language is Turkish, the admin should understand and read the Turkish language.
 Admin must have the ability to add, remove and edit employees to the system.
 Admin must have the ability to add, remove employees to the teams.
 
 
-## **2.2.3 Teams**
+### **2.2.3 Teams**
 Teams must consist of HR elements.
 
 
 ## **2.3 Product Functions**
+
 	HR VR Simulation Platform for Risk Management Education implements functions required to meet the desired properties. All of these functions are necessary for the system to work regularly.
 
-# **2.3.1 Authentication and Authorization**
+### **2.3.1 Authentication and Authorization**
+
 Users registered in the database by the administrator can log into the system. To access assignment information, the user account must be authorized, as well as the username and password must be verified. These tasks are essentially performed by functions implemented under the title of Authentication and Authorization main function.
 
-# **2.3.2 Process Data**
+### **2.3.2 Process Data**
 
 Our data is about scores, user information, and assignments that include different recruitment questions and psychological test questions and their answers. Its major functions are essentially providing users to manage the database according to the desired task. These management tasks are the basis feature of the simulation. 
 
 ## **2.4 Constraints,Assumptions and Dependencies**
 
 **Regularity Policies:**
+
 Users must be part of the company that owns the product and must be a human resources employee. It means that, every user has an account already created by Admin.
 
 **Hardware limitation:**
+
 Our simulation will work on each operating system. However, the simulation system and the database will work on a cloud. 
 
-### 3. Requirement Specification
+# 3. Requirement Specification
 
 This project has some defined functional/non-functional requirements about the modes and users to be executed.
 
@@ -145,7 +159,7 @@ This project has some defined functional/non-functional requirements about the m
 
 This section specifies hardware, software, or database items that a system or component should interface.
 
-## **3.1.1 User Interfaces**
+### **3.1.1 User Interfaces**
 
 Whole of the users will see the same page when they enter the simulation. On this page, the user enters the password and username.
 
@@ -165,6 +179,7 @@ In this tab, Admins can add new users to the system. Admin can add users with us
 
 In this tab, managers can see registered users. They can remove and add users with the help of this tab. With the search button in this tab, the manager will be able to see the user list(similar with User List Tab but here there are options to edit) and edit the information of the users in this list. If the manager wants to view the user, it will see the user's information in an editable state.
 Also managers can add and remove employees to a team. 
+
 **3.1.1.4 User List Tab **
 
 In that tab, the Admin can list whole human resource employees. Moreover, there exists a search button in the Manager tab which lets the admin select employees from the list by searching. Later, choosing the employee a new window is opened with knowledge about that employee. 
@@ -187,7 +202,7 @@ The application will use the HTTP protocol for access over the internet. The Web
 
 ## **3.2 Functional Requirement**
 
-# **3.2.1  Login Use Case:**
+### **3.2.1  Login Use Case:**
 Buttons:
 
 Start
@@ -206,11 +221,11 @@ As can be seen from the diagram, admin and user can log in to the application us
 
 **Step by Step Description:**
 
-1. ) Admin and user log in to the application with password and user.
+1.) Admin and user log in to the application with password and user.
 2.) If the user entered his password incorrectly, he will receive an "invalid password" warning. He/she must enter the correct password to log in.
 3.) If the user forgets his / her password, he / she clicks the Forget Password button and a new random login password is sent to his / her mail.
 
-**3.2.2 Options Menu Use Case for Setting:**
+### **3.2.2 Options Menu Use Case for Setting:**
 Buttons:
 
 Pause
@@ -243,7 +258,7 @@ If the user clicks on the display instructions button,  a panel that shows the i
 If the user clicks on the exit button, simulation will end and the main menu will be seen. 
 
 
-**3.2.3 Profile Setting Use Case for Personal Information:**
+### **3.2.3 Profile Setting Use Case for Personal Information:**
 
 Buttons:
 For Employee Profile: (Figure 4)
@@ -326,7 +341,7 @@ If the admin clicks on the delete the team button, the simulation will open a ne
 If the admin clicks on the see the teams’ scores button, the simulation will open a new panel that includes the teams and their scores next to them as a list.
 If the  admin clicks on the exit button, the admin will be back to the profile management page.
 
-# **3.2.4 Training Mode Use Case:**
+### **3.2.4 Training Mode Use Case:**
 
 Buttons:
 
@@ -360,7 +375,7 @@ After completing this mode, the user can switch to office mode using the switch 
 Finally, the user can see his/her own score by clicking the displaying score button at the end of the quiz.
 If the  employee clicks on the exit button, the employee will log out and the login page will come to display.
 
-# **3.2.5 Office Mode Use Case:**
+### **3.2.5 Office Mode Use Case:**
 
 Buttons:
 
@@ -403,7 +418,7 @@ If the  employee clicks on the exit button, the employee will log out and the lo
 
 
 
-# **3.2.5 Office-Team Mode Use Case:**
+### **3.2.5 Office-Team Mode Use Case:**
 
 Buttons:
 
@@ -439,10 +454,9 @@ Then, users go through the steps that single users go through as a team.
 After the quiz is finished, the team can display their score using the displaying score button.
 
 
+## **3.3 Non­functional Requirements**
 
-**## 3.3 Non­functional Requirements**
-
-# **3.3.1 Performance Requirement**
+### **3.3.1 Performance Requirement**
 
 Simulation design must run smoothly without any latency to keep the level of immersion high. This requirement depends on the various features of the user's computer. Minimum requirements are  listed below.
 
@@ -453,9 +467,9 @@ Video Output: HDMI 1.4, DisplayPort 1.2 or newer
 USB port:1x USB 2.0 or better port 
 Operating System: Windows 10 (64-bit), Ubuntu 16.10 equivalent operating systems or better versions
 
-### **3.4 Software System attributes **
+## **3.4 Software System attributes **
 
-**## 3.4.2 Portability**
+# **3.4.2 Portability**
 
 This simulation was designed using Unreal Engine 4. 
 This project can run on all types of computer platforms, including Windows, Linux and MAC. 
@@ -486,7 +500,7 @@ VR glasses can lead to various problems in long term use. Therefore, the duratio
 
 
 
-**### 4.References**
+# **4.References**
 
 [1]Cansu Hekim,Bekir Doğru,Zaman Safari,Hamid Siddiqi. Human Resource Management System SRS Document.  25.11.2011, [Online] . Available from: “Microsoft Word - SRS-innovasoft.doc (metu.edu.tr)” .[Latest Accessed: November 3rd 2020].
 [2] Sedanur DOĞAN, Nesil MEŞURHAN, Mert Ali GÖZCÜ. Simulacrum: Simulated Virtual Reality for Emergency Medical Intervention in Battle Field Conditions. 29/12/2016, [Online] . Available from: “SRS_Simulacrum_2ndEd.pdf (cankaya.edu.tr)” .[Latest Accessed: November 3rd 2020].
