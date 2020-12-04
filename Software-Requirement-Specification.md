@@ -468,13 +468,20 @@ This mode is intended to teach office mode for users who have not used the simul
 
 **Step by Step Description:**
 
-First, if the user receives a quiz for the first time, training mode comes automatically. If the user does not take the first quiz, the user can select the skip training button.
-The user can view the settings by clicking the display options button.
-When training mode starts, the user faces questions that are not in office mode.
-After the user answers the questions by clicking on them in the quiz with the instructions, the training mode ends.
-After completing this mode, the user can switch to office mode using the switch office mode button if he wants, or join training mode again with the restart button.
-Finally, the user can see his/her own score by clicking the displaying score button at the end of the quiz.
-If the  employee clicks on the exit button, the employee will log out and the login page will come to display.
+1. First, if the user receives a quiz for the first time, training mode comes automatically. If the user does not take the first quiz, the user can select the skip training button.
+
+2. The user can view the settings by clicking the display options button.
+
+3. When training mode starts, the user faces questions that are not in office mode.
+
+4. After the user answers the questions by clicking on them in the quiz with the instructions, the training mode ends.
+
+5. After completing this mode, the user can switch to office mode using the switch office mode button if he wants, or join training mode again with the restart button.
+
+6. Finally, the user can see his/her own score by clicking the displaying score button at the end of the quiz.
+
+7. If the  employee clicks on the exit button, the employee will log out and the login page will come to display.
+
 
 ### **3.2.5 Office Mode Use Case:**
 
@@ -500,27 +507,27 @@ Diagram:
 _Figure 7: Office Use Case_
 
 
-# **Brief Description: **
+**Brief Description: **
 
 In office mode, the user is asked several questions selected from the questions in the question pool on topics such as business instructions, duties and responsibilities. After the user answers these questions, the application user is tested by two different methods. The first method shows several risks/hazards related to the process step experienced by the application user, from the risks/hazards previously included in the risk pool. The user tries to eliminate the risks by finding the correct control. In the second method, a risk occurs in the area where the user is located (selected from the risks in the risk pool) . The user is asked what to do to prevent this. Scoring is done according to the correct and incorrect answers of the user.
 
 **Step by Step Description:**
 
-The user encounters questions.
-The app user answers the questions by clicking on the answer they find correct, and their answers are scored.
-The user can switch to the next step with the next button.
-The application user moves to the stage where they can perform their duties by progressing through the process steps of the recruitment process.
-At this stage, the application user is tested by two different methods.
-The first method shows several risks from the risks in the risk pool.
-To avoid these risks, the user is asked to find the correct control activity option.
-If the user has found the right option, the danger is eliminated. If the user does not find the correct option, the danger becomes a risk. The user is given a point.
-Corrective control activities are shown to the user.
-If the user has found the correct control, the risk is reduced or eliminated. The user is given a point.
-In the second method, a risk occurs in the user's area (selected from the risks in the risk pool), the user is asked what/what to do to prevent it. Scoring is done according to the correct and incorrect answers of the user.
-The user can see the score from the display panel during the application process and at the end of the application.
-The user can view the options from the display options button.
-After the user has finished the quiz or when answering the quiz, he / she can enter the quiz again using the restart button if he / she wishes.
-If the  employee clicks on the exit button, the employee will log out and the login page will come to display.
+1. The user encounters questions.
+2. The app user answers the questions by clicking on the answer they find correct, and their answers are scored.
+3. The user can switch to the next step with the next button.
+4. The application user moves to the stage where they can perform their duties by progressing through the process steps of the recruitment process.
+5. At this stage, the application user is tested by two different methods.
+6. The first method shows several risks from the risks in the risk pool.
+7. To avoid these risks, the user is asked to find the correct control activity option.
+8. If the user has found the right option, the danger is eliminated. If the user does not find the correct option, the danger becomes a risk. The user is given a point.
+9. Corrective control activities are shown to the user.
+10. If the user has found the correct control, the risk is reduced or eliminated. The user is given a point.
+11. In the second method, a risk occurs in the user's area (selected from the risks in the risk pool), the user is asked what/what to do to prevent it. Scoring is done according to the correct and incorrect answers of the user.
+12. The user can see the score from the display panel during the application process and at the end of the application.
+13. The user can view the options from the display options button.
+14. After the user has finished the quiz or when answering the quiz, he / she can enter the quiz again using the restart button if he / she wishes.
+15. If the  employee clicks on the exit button, the employee will log out and the login page will come to display.
 
 
 
@@ -563,10 +570,10 @@ In this mode, users answer questions as a team. Users observe the implementation
 
 **Step by Step Description:**
 
-The team encounters questions.
-The team must choose a common option to move on to the next question.
-Then, users go through the steps that single users go through as a team.
-After the quiz is finished, the team can display their score using the displaying score button.
+1. The team encounters questions.
+2. The team must choose a common option to move on to the next question.
+3. Then, users go through the steps that single users go through as a team.
+4. After the quiz is finished, the team can display their score using the displaying score button.
 
 
 ## **3.3 Non­functional Requirements**
