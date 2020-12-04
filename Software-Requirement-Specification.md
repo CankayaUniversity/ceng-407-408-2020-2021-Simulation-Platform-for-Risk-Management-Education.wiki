@@ -1,4 +1,4 @@
-# _**Software Requirement Specification**_[(Click to see full document)](https://docs.google.com/document/d/1TegwUZflqSMrN8HfmtUqac0uEnC2pvLn-RLxCg071rE/edit#heading=h.9oep74tm5y33)
+# _**Software Requirement Specification**_
 
 # _**Çankaya University**_
 
