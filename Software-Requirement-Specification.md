@@ -273,17 +273,17 @@ As can be seen from the diagram, admin and user can log in to the application us
 ### **3.2.2 Options Menu Use Case for Setting:**
 Buttons:
 
-Pause
+* Pause
 
-Continue
+* Continue
 
-Change Volume Settings
+* Change Volume Settings
 
-Start Over
+* Start Over
 
-Display Instructions
+* Display Instructions
 
-Exit
+* Exit
 
 
 Diagram:
@@ -322,48 +322,48 @@ Buttons:
 
 For Employee Profile: (Figure 4)
 
-Edit
+* Edit
 
-See the assignments result
+* See the assignments result
 
-Start the quiz
+* Start the quiz
 
-See the team score that were enrolled
+* See the team score that were enrolled
 
-See the teams
+* See the teams
 
-Exit 
+* Exit 
 
 ----------------------------------------------------------------------------------
 
 For Admin profile: (Figure 5)
 
-Teams (This button is explained in detail in the Figure6/Admin-team profile case.)
+* Teams (This button is explained in detail in the Figure6/Admin-team profile case.)
 
-Add Questions
+* Add Questions
 
-Delete Questions
+* Delete Questions
 
-Update Questions
+* Update Questions
 
-See all the score of the Participants
+* See all the score of the Participants
 
-Edit
+* Edit
 
-Exit
+* Exit
 
 -----------------------------------------------------------------------------------
 For admin-teams profile: (Figure 6)
 
-Edit the team
+* Edit the team
 
-Create New Team
+* Create New Team
 
-Delete the Team
+* Delete the Team
 
-See the teams’ score
+* See the teams’ score
 
-Exit
+* Exit
 
 ------------------------------------------------------------------------------------
 
@@ -447,17 +447,17 @@ The teams profile diagram ( Figure 6) shows the teams management setting panel. 
 
 Buttons:
 
-Displaying Score
+* Displaying Score
 
-Display Options	
+* Display Options	
 
-Take Quiz
+* Take Quiz
 
-Answer Questions
+* Answer Questions
 
-Skip Training
+* Skip Training
 
-Exit
+* Exit
 
 
 
@@ -495,17 +495,17 @@ This mode is intended to teach office mode for users who have not used the simul
 
 Buttons:
 
- Scenario
+ * Scenario
 
- Displaying Score
+ * Displaying Score
 
- Display Options
+ * Display Options
 
- Chat Box
+ * Chat Box
 
- Move
+ * Move
 
- Take Quiz
+ * Take Quiz
 
 
 
@@ -545,25 +545,25 @@ In office mode, the user is asked several questions selected from the questions 
 
 Buttons:
 
-Scenario
+* Scenario
 
-Take Quiz
+* Take Quiz
 
-Displaying Score
+* Displaying Score
 
-Display Options
+* Display Options
 
-Chat Box
+* Chat Box
 
-Next
+* Next
 
-Restart
+* Restart
 
-Displaying Own Score
+* Displaying Own Score
 
-Displaying Team Members Score
+* Displaying Team Members Score
 
-Exit
+* Exit
 
 
 
