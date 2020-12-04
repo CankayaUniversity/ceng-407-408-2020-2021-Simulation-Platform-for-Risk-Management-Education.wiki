@@ -202,6 +202,7 @@ This section specifies hardware, software, or database items that a system or co
 Whole of the users will see the same page when they enter the simulation. On this page, the user enters the password and username.
 Later on authentication, users will see the interface. This interface includes different tabs according to their role types. These tabs can be named as; Personal Data Tab, Add New User Tab, Manager Tab, Users List Tab and Arrange Roles Tab. These tabs can be explained in detail as:
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/login.jpeg)
 
 **_Figure 1 : Login screen_**
 
@@ -250,6 +251,8 @@ Exit
 Forgot Password
 Diagram:
 
+https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/login1.jpeg
+
 _Figure 2: Login Use Case_
 
 
@@ -285,6 +288,7 @@ Exit
 
 Diagram:
 
+https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/options1.jpeg
 
 _Figure 3: Options Use Case_
 
@@ -366,10 +370,15 @@ Exit
 
 Diagram:
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/employeeprofile.jpeg)
 
 _Figure 4 :Employee  Profile Use Case Diagram_
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/admin.jpeg)
+
 _Figure 5: Admin Profile Case Diagram_ 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/teams.jpeg)
 
 _Figure 6: Admin-teams profile setting case diagram_
 
@@ -456,6 +465,8 @@ Exit
 	
 Diagram:
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/traiinig%20mode%201.PNG)
+
 _Figure 6: Training Use Case_
 
 **Brief Description:**
@@ -501,6 +512,7 @@ Buttons:
 Diagram:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/office%20mode1.PNG)
+
 _Figure 7: Office Use Case_
 
 
@@ -559,7 +571,7 @@ Exit
 
 Diagram:
 
-
+![Figure 8: Office Team Mode](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/officetemamode.PNG)
 
 
 **Brief Description:**
