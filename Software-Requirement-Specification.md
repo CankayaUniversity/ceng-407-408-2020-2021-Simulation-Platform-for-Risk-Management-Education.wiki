@@ -242,7 +242,7 @@ The application will use the HTTP protocol for access over the internet. The Web
 
 ## **3.2 Functional Requirement**
 
-__### **3.2.1  Login Use Case:**__
+###__ **3.2.1  Login Use Case:**__
 
 Buttons:
 
