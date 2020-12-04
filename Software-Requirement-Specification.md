@@ -1,4 +1,4 @@
-# _**Software Requirement Specification**_
+# _**Software Requirement Specification**_[(Click to see full document)](https://docs.google.com/document/d/1TegwUZflqSMrN8HfmtUqac0uEnC2pvLn-RLxCg071rE/edit#heading=h.9oep74tm5y33)
 
 # _**Çankaya University**_
 
@@ -9,9 +9,7 @@
 ## _**Dilan ÇELEBİ-201611011**_
 
 
-
 Content
-
 
 1.Introduction	4
 
