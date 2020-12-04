@@ -242,7 +242,7 @@ The application will use the HTTP protocol for access over the internet. The Web
 
 ## **3.2 Functional Requirement**
 
-###__ **3.2.1  Login Use Case:**__
+3.2.1  Login Use Case:
 
 Buttons:
 
@@ -272,7 +272,7 @@ As can be seen from the diagram, admin and user can log in to the application us
 3.) If the user forgets his / her password, he / she clicks the Forget Password button and a new random login password is sent to his / her mail.
 
 
-__### **3.2.2 Options Menu Use Case for Setting:**
+### **3.2.2 Options Menu Use Case for Setting:**
 Buttons:
 
 * Pause
@@ -445,7 +445,7 @@ The teams profile diagram ( Figure 6) shows the teams management setting panel. 
 7. If the  admin clicks on the exit button, the admin will be back to the profile management page.
 
 
-__### **3.2.4 Training Mode Use Case:**
+### **3.2.4 Training Mode Use Case:**
 
 Buttons:
 
@@ -543,7 +543,7 @@ In office mode, the user is asked several questions selected from the questions 
 
 
 
-__### **3.2.5 Office-Team Mode Use Case:**
+### **3.2.5 Office-Team Mode Use Case:**
 
 Buttons:
 
