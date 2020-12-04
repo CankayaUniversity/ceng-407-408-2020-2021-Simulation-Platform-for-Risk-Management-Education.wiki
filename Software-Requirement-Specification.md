@@ -245,13 +245,13 @@ The application will use the HTTP protocol for access over the internet. The Web
 
 Buttons:
 
-* Start
-* Login as Admin
-* Exit
-* Forgot Password
+Start
+Login as Admin
+Exit
+Forgot Password
 Diagram:
 
-https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/login1.jpeg
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/login1.jpeg)
 
 _Figure 2: Login Use Case_
 
@@ -288,7 +288,7 @@ Exit
 
 Diagram:
 
-https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/options1.jpeg
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/options1.jpeg)
 
 _Figure 3: Options Use Case_
 
