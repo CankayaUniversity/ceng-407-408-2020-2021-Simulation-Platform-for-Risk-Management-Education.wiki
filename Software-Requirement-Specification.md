@@ -508,8 +508,7 @@ _Figure 7: Office Use Case_
 
 
 
-**Brief Description: **
-
+**Brief Description:**
 
 In office mode, the user is asked several questions selected from the questions in the question pool on topics such as business instructions, duties and responsibilities. After the user answers these questions, the application user is tested by two different methods. The first method shows several risks/hazards related to the process step experienced by the application user, from the risks/hazards previously included in the risk pool. The user tries to eliminate the risks by finding the correct control. In the second method, a risk occurs in the area where the user is located (selected from the risks in the risk pool) . The user is asked what to do to prevent this. Scoring is done according to the correct and incorrect answers of the user.
 
