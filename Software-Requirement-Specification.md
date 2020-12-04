@@ -2,10 +2,6 @@
 
 # _**Çankaya University**_
 
-
-
-
-
 ## _**HR Simulation Platform for Risk Management Education**_
 
 ## _**Beril ERZURUM-201611021**_
@@ -205,6 +201,7 @@ This section specifies hardware, software, or database items that a system or co
 
 Whole of the users will see the same page when they enter the simulation. On this page, the user enters the password and username.
 Later on authentication, users will see the interface. This interface includes different tabs according to their role types. These tabs can be named as; Personal Data Tab, Add New User Tab, Manager Tab, Users List Tab and Arrange Roles Tab. These tabs can be explained in detail as:
+
 
 **_Figure 1 : Login screen_**
 
