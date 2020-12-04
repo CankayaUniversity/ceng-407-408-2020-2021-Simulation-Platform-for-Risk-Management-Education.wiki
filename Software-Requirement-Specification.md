@@ -1,14 +1,4 @@
-# _**Software Requirement Specification**_
-
-# _**Çankaya University**_
-
-## _**HR Simulation Platform for Risk Management Education**_
-
-## _**Beril ERZURUM-201611021**_
-## _**Buse DEMİRCİ-201711021**_
-## _**Dilan ÇELEBİ-201611011**_
-
-
+[Access SRS pdf via this link:](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/SRS_CENG407_5.pdf)
 # **1.Introduction**
 
 ## **1.1 Problem Definition**
