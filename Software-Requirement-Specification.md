@@ -249,6 +249,7 @@ Buttons:
 * Login as Admin
 * Exit
 * Forgot Password
+
 Diagram:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/login1.jpeg)
