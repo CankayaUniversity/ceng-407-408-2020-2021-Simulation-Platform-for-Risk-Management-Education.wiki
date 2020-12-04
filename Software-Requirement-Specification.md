@@ -212,7 +212,7 @@ Later on authentication, users will see the interface. This interface includes d
 
 In this tab, employees will be able to see their personal information that appears in a user-friendly layout, and, thanks to this tab, they will be feasible to edit and update non-assignment, name-surname information in others. 
 
-**3.1.1.2 Add New User Tab **
+**3.1.1.2 Add New User Tab**
 
 In this tab, Admins can add new users to the system. Admin can add users with user ID,password and username. This user will be created by synchronizing with an employee with the same identity from the employee database.
 
@@ -221,7 +221,7 @@ In this tab, Admins can add new users to the system. Admin can add users with us
 In this tab, managers can see registered users. They can remove and add users with the help of this tab. With the search button in this tab, the manager will be able to see the user list(similar with User List Tab but here there are options to edit) and edit the information of the users in this list. If the manager wants to view the user, it will see the user's information in an editable state.
 Also managers can add and remove employees to a team. 
 
-**3.1.1.4 User List Tab **
+**3.1.1.4 User List Tab**
 
 In that tab, the Admin can list whole human resource employees. Moreover, there exists a search button in the Manager tab which lets the admin select employees from the list by searching. Later, choosing the employee a new window is opened with knowledge about that employee. 
 
@@ -244,6 +244,7 @@ The application will use the HTTP protocol for access over the internet. The Web
 ## **3.2 Functional Requirement**
 
 ### **3.2.1  Login Use Case:**
+
 Buttons:
 
 Start
@@ -263,17 +264,25 @@ As can be seen from the diagram, admin and user can log in to the application us
 **Step by Step Description:**
 
 1.) Admin and user log in to the application with password and user.
+
 2.) If the user entered his password incorrectly, he will receive an "invalid password" warning. He/she must enter the correct password to log in.
+
 3.) If the user forgets his / her password, he / she clicks the Forget Password button and a new random login password is sent to his / her mail.
+
 
 ### **3.2.2 Options Menu Use Case for Setting:**
 Buttons:
 
 Pause
+
 Continue
+
 Change Volume Settings
+
 Start Over
+
 Display Instructions
+
 Exit
 
 
@@ -289,42 +298,69 @@ As seen in figure 3 user option menu use case diagram. When the user enters trai
 
 **Step by Step Description:**
 
-The user must click the pause button to stop the simulation. 
-The user must click the continue button to resume the simulation from where it left off. 
-If the user clicks on the Change Volume Settings button, a voice panel is displayed on the screen.
- The user can increase the volume by selecting the plus sign “+” button.
-The user can decrease the volume by selecting the minus sign “-” button. 
-If the user clicks on  the start over button, the simulation will restart.
-If the user clicks on the display instructions button,  a panel that shows the instructions of the simulation is displayed. 
-If the user clicks on the exit button, simulation will end and the main menu will be seen. 
+1. The user must click the pause button to stop the simulation. 
+
+2. The user must click the continue button to resume the simulation from where it left off. 
+
+3. If the user clicks on the Change Volume Settings button, a voice panel is displayed on the screen.
+
+4.  The user can increase the volume by selecting the plus sign “+” button.
+
+5. The user can decrease the volume by selecting the minus sign “-” button.
+ 
+6. If the user clicks on  the start over button, the simulation will restart.
+
+7. If the user clicks on the display instructions button,  a panel that shows the instructions of the simulation is displayed.
+ 
+8. If the user clicks on the exit button, simulation will end and the main menu will be seen. 
 
 
 ### **3.2.3 Profile Setting Use Case for Personal Information:**
 
 Buttons:
+
 For Employee Profile: (Figure 4)
+
 Edit
+
 See the assignments result
+
 Start the quiz
+
 See the team score that were enrolled
+
 See the teams
+
 Exit 
 ----------------------------------------------------------------------------------
 For Admin profile: (Figure 5)
+
 Teams (This button is explained in detail in the Figure6/Admin-team profile case.)
+
 Add Questions
+
 Delete Questions
+
 Update Questions
+
 See all the score of the Participants
+
 Edit
+
 Exit
 -----------------------------------------------------------------------------------
 For admin-teams profile: (Figure 6)
+
 Edit the team
+
 Create New Team
+
 Delete the Team
+
 See the teams’ score
+
 Exit
+
 ------------------------------------------------------------------------------------
 
 
@@ -345,42 +381,53 @@ The employee profile diagram (Figure 4) shows the employee profile management se
 
 **Step by Step Description:**
 
-If the employee clicks on the edit button, see the main information, username, password,email, and can edit except name,surname and assignment scores.
-If the employee clicks on the see the assignment result button, the simulation will display all the assignment scores.
-If the employee clicks on the quiz button, simulation will lead to office mode and quiz will start.
-If the employee clicks on the see the teams button, simulation will open the team list that the employee has been enrolled by admin.
-If the employee clicks on the see the team score that were enrolled button, simulation will open the team list with their assignment scores.
-If the  employee clicks on the exit button, the employee will log out and the login page will come to display.
+1. If the employee clicks on the edit button, see the main information, username, password, email, and can edit except name, surname and assignment scores.
+
+2. If the employee clicks on the see the assignment result button, the simulation will display all the assignment scores.
+
+3. If the employee clicks on the quiz button, simulation will lead to office mode and quiz will start.
+
+4. If the employee clicks on the see the teams button, simulation will open the team list that the employee has been enrolled by admin.
+
+5. If the employee clicks on the see the team score that were enrolled button, simulation will open the team list with their assignment scores.
+
+6. If the  employee clicks on the exit button, the employee will log out and the login page will come to display.
 		
 
 **Brief Description:**
 
-	The admin profile diagram (Figure 5)  shows the admin profile management setting part. When the admin logs in the main page has a panel that contains these buttons.
+The admin profile diagram (Figure 5)  shows the admin profile management setting part. When the admin logs in the main page has a panel that contains these buttons.
 
 **Step by Step Description:**
 
-If the admin clicks on the teams button, the teams page will open and the teams panel will be seen.
-If the admin clicks on the add questions button, the page for adding questions will be opened and admin can add a new question.
-If the admin clicks on  the delete questions button,  the page for deleting questions will be opened and admin can delete the question that was selected.
-If the admin clicks on  the update questions button,  the page for updating questions will be opened and admin can update the question that was selected.
-If the admin clicks on  the see all the score of participants button,  the page for the score page will be opened and the admin can see the scores of the participants.
-If the admin clicks on the edit buttons, the admin first sees all the participants after selecting a participant, admin can edit all the information except assignment scores.
-If the  admin clicks on the exit button, the admin will log out and the login page will come to display.
+1. If the admin clicks on the teams button, the teams page will open and the teams panel will be seen.
+
+2. If the admin clicks on the add questions button, the page for adding questions will be opened and admin can add a new question.
+
+3. If the admin clicks on  the delete questions button,  the page for deleting questions will be opened and admin can delete the question that was selected.
+
+4. If the admin clicks on  the update questions button,  the page for updating questions will be opened and admin can update the question that was selected.
+
+5. If the admin clicks on  the see all the score of participants button,  the page for the score page will be opened and the admin can see the scores of the participants.
+
+6. If the admin clicks on the edit buttons, the admin first sees all the participants after selecting a participant, admin can edit all the information except assignment scores.
+
+7. If the  admin clicks on the exit button, the admin will log out and the login page will come to display.
 
 
 **Brief Description:**
 
-	The teams profile diagram ( Figure 6) shows the teams management setting panel. When the admin clicks on the teams button this panel.
+The teams profile diagram ( Figure 6) shows the teams management setting panel. When the admin clicks on the teams button this panel.
 
 **Step by Step Description:**
 
-If the admin clicks on the edit the team button, the simulation will open a new panel that includes the teams and after choosing the team, the unenrolled participant and enrolled participant panel will be opened.
- If admin clicks on the  unenrolled participant button, simulation will open the participant list and the selected user will be removed from the list.
-If admin clicks on the  enrolled participant button, simulation will open the participant list and the selected user will be added from the list.
-If the admin clicks on the create new team button, the simulation will open a new panel that includes the participants and after choosing the participants, the team will be created.
-If the admin clicks on the delete the team button, the simulation will open a new panel that includes the teams and after choosing the team, the team will be deleted.
-If the admin clicks on the see the teams’ scores button, the simulation will open a new panel that includes the teams and their scores next to them as a list.
-If the  admin clicks on the exit button, the admin will be back to the profile management page.
+1. If the admin clicks on the edit the team button, the simulation will open a new panel that includes the teams and after choosing the team, the unenrolled participant and enrolled participant panel will be opened.
+2. If admin clicks on the  unenrolled participant button, simulation will open the participant list and the selected user will be removed from the list.
+3. If admin clicks on the  enrolled participant button, simulation will open the participant list and the selected user will be added from the list.
+4. If the admin clicks on the create new team button, the simulation will open a new panel that includes the participants and after choosing the participants, the team will be created.
+5. If the admin clicks on the delete the team button, the simulation will open a new panel that includes the teams and after choosing the team, the team will be deleted.
+6. If the admin clicks on the see the teams’ scores button, the simulation will open a new panel that includes the teams and their scores next to them as a list.
+7. If the  admin clicks on the exit button, the admin will be back to the profile management page.
 
 ### **3.2.4 Training Mode Use Case:**
 
