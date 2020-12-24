@@ -216,7 +216,7 @@ The project design by using the MYSQL database and the tables are shown in figur
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/blokdiagram.JPG)
 
-## **3.1 Brief Description of Figure **
+## **3.1 Brief Description of Figure**
 
 Each box in the block diagram constitutes the components of our project. The main components of our project are its sub-components.
 
