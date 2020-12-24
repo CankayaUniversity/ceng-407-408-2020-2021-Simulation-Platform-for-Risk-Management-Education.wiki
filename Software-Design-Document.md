@@ -45,7 +45,7 @@ To develop this simulation, we planned to use the waterfall development methodol
 
 ## **2.2 Architecture Design of Simulation**
 
-# **2.2.1 Login Management**
+### **2.2.1 Login Management**
 **_Summary:_** This system is only used by manager and the employees working in the Human resources department. The user must login otherwise the user cannot access the application. 
 
 **_Actor:_** Manager, HR employees
