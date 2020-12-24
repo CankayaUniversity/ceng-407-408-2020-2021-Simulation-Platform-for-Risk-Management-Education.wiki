@@ -188,7 +188,7 @@ The project design by using the MYSQL database and the tables are shown in figur
 
 ### **2.3.1 Table Descriptions**
 
-https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/playertable.JPG
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/playertable.JPG)
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/quiz.JPG)
 
@@ -211,4 +211,48 @@ https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/teammember.JPG)
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/membership%20history.JPG)
+
+# **3. USE CASE REALIZATIONS**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/blokdiagram.JPG)
+
+## **3.1 Brief Description of Figure **
+
+Each box in the block diagram constitutes the components of our project. The main components of our project are its sub-components.
+
+### **3.1.1 GUI Design**
+
+Users can use and interact with the system using the GUI. Our GUI system consists of three main components. The first of these is the Main Menu. In the main menu, users can log in to the simulation using their usernames and passwords. The Game Manager page welcomes logged-in users. On this page ,users can see their own profiles and edit parts of this profile that have edit permissions. They can view the scores they receive from quizzes and the teams they are involved in. Users can start a quiz with the help of the buttons on this page and take the training mode if they want. In the Quiz Panel, users are shown questions and answers that are the content of the quiz. How the user interacts with these panels is described in the quiz design section. The options component can be accessed both on the Game Manager page and on the three modes of the simulation from the buttons in the upper-right corner of the screen. In the Options section , the user can continue the paused game, change the audio settings, start the quiz from the beginning, or display the instructions.
+
+### **3.1.2 Environment Design**
+
+There is just one specific environment, in which the game takes place is the same for all modes and takes place in a certain office environment. 
+
+### **3.1.3 Sound Editing**
+
+In the simulation, it is aimed to increase the reality with sound effect.There are some sound effects during the quiz.
+
+### **3.1.4 Quiz Design**
+ 
+In quizzes, questions are designed to teach managing risks by coming up with an algorithm we have determined, not sequentially. The questions have different score values with different fields. Therefore, users are scored with different solutions according to the risks they take. The answers to the questions can also be of different types such as true / false or alternative. The panel includes answers and also users can see scores from the score panel.
+
+### **3.1.5 Characteristic Mechanic Design**
+
+This module is used to determine the participant's abilities. The participant can answer the quiz questions individually and as a team, and participate in training in training mode.
+
+# **4. ENVIRONMENT**
+
+## **4.1 Modelling Environment**
+
+The office environment, which is the only environment in our project, was designed by three-dimensional modeling and staying true to a real-life office environment. The office environment is created using Unreal Engine.
+In our project, the office environment was used in three modes. Because users ' main goal is to complete the quiz, they do not interact with most objects in the office environment. The user starts the game by sitting at a table. Then she/he starts the quiz by entering a dialog with the other person. Quiz questions and answers appear in front of the user by taking part in the panel they are related to. At this stage, the user clicks on the answer that they think is correct and moves to the next question of the quiz. By repeating these steps, the user completes the quiz.
+Unlike other modes in training mode, the user is not subjected to a real quiz. Again ,he tries to complete a quiz that takes place in an office environment, a demo of office mode, with the help of instructions that appear on the screen.
+In office team mode, users are kept as quiz teams. Again, the office environment is used as the environment. Users move on to the next question by clicking on the answer they think is correct. The correct answer is considered stylish, with the highest number of votes. When users complete the quiz as a team, their scores are recorded and displayed on their profile pages.
+
+# **5. REFERENCES**
+
+[1] Sedanur DOĞAN-201211020, Nesil MEŞURHAN-201211037, Mert Ali GÖZCÜ-201411405. Date: 23/12/2016. Software Design Document,Simulacrum: Simulated Virtual Reality for Emergency Medical Intervention in BattleField Conditions. Link:http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/10/SDD_Simulacrum.pdf.
+
+[2] Submitted to: Mr. Serguei Mokhov. Software Design Document, Testing, and Deployment and Configuration Management, Unified University Inventory System (UUIS). Date:Winter 2010. Link:https://arxiv.org/ftp/arxiv/papers/1005/1005.0595.pdf.
+
 
