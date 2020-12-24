@@ -64,3 +64,127 @@ To develop this simulation, we planned to use the waterfall development methodol
 **_Priority:_**  High
 
 
+### 2.2.2 Options Management
+
+**_Summary:_**The user can pause the simulation, resume the game from where it left off, change the audio settings, view the instructions, and start the game over.
+
+**_Actor:_**HR employees
+
+**_Preconditions:_** The user must have started the program, logged in to the system, and selected the options button.
+
+**_Basic Sequence:_**
+
+1.The user can pause the simulation by selecting the options button.
+2.The user can resume the simulation by selecting the continue button.
+3.The user can change the sound settings of the simulation by selecting the change volume settings button.
+4.The user can select the display instructions button and view the instructions.
+5.The user can exit the simulation by selecting the exit button.
+
+**_Exception:_** None
+
+**_Post Condition:_** None
+
+**_Priority:_** Medium
+
+### **2.2.3 Profile Management**
+
+**_Summary:_**  Users can view their profiles and make changes in certain areas. Manager can delete profiles of users, create profiles for new users and make changes in some areas. 
+
+**_Actor:_** Manager, HR employees
+
+**_Preconditions:_** User must be logged in.
+
+**_Basic Sequence:_**
+
+**_For Admin:_**
+
+1. Admin can create new users and manage with their profile information.
+2. Admin can edit whole information about employees except assignment information.
+3. Admin can add new questions, delete questions, and edit questions.
+4. Admin can view users' scores.
+5. Admin can create teams, add new team members, delete teams, delete team members.
+6. Admin can view team scores, team members and their own scores.
+7. Admin can exit from profile using the exit button.
+
+**_For Users:_**
+
+1. Users can edit every information except  name,surname and assignment scores.
+2. Users can view assignment scores.
+3. The user can view which team user is in, team sports and user’s own score.
+4. Users can exit from profile using the exit button.
+
+**_Exception:_** Database connection may be lost, but data is not lost with synchronization and user information can be saved later.
+
+**_Post Condition:_** User must be logged in and clicks on the profile button.
+
+**_Priority:_** Medium
+
+### **2.2.4 Training Mode**
+
+**_Summary:_** This system is used by the user. User can display scores, display options, take quizzes, answer questions, skip training, switch to the office mode and exit.
+
+**_Actor:_** HR employees
+
+**_Preconditions:_** The user must have started the program, logged in to the system and selected training mode.
+
+**_Basic Sequence:_**
+
+The quiz will be started when the user starts training mode.
+The user can answer questions by following the instructions.
+The user can complete the training mode and switch to office mode with the switch office mode button at the end.
+The user can pass the training with the skip training button.
+The user can view the score using the display score button.
+The user can view the options by selecting the display options button.
+The user can exit training mode with the exit button.
+
+**_Exception:_** None
+
+**_Post Condition:_** None
+
+**_Priority:_** Medium
+
+### **2.2.5 Office Mode**
+
+**_Summary:_** The user encounters multiple questions from the question pool and tries to eliminate the risks by finding the right controls.
+
+**_Actor:_** HR employees
+
+**_Preconditions:_** User must be logged in, past the training mode and entered office mode.
+
+**_Basic Sequence:_**
+1. User encounters a question from the question pool
+2. While answering the question, if the user chooses the correct control, the risk will be eliminated and this will be given to the user as points.
+
+**_Exception:_** None
+
+**_Post Condition:_** To see the next question, you should say next and transfer the user's score to the database.
+
+**_Priority:_** High
+
+### **2.2.6 Office-Team Mode** 
+
+**_Summary:_**   The team of human resources employees encounters multiple questions from the question pool and tries to eliminate the risks by finding the right controls.
+
+**_Actor:_** HR employees
+
+**_Preconditions:_** Whole human resources employee of teams must be logged in, past the training mode and entered office team mode.
+
+**_Basic Sequence:_** 
+
+1. Team encounters a question from the question pool.
+2. While answering the question, if the team chooses the correct control, the risk will be eliminated and this will be given to the team as points.
+
+**_Exception:_** None
+
+**_Post Condition:_**  To see the next question, you should say next and transfer the user's score to the database.
+
+**_Priority:_** High 
+
+## **2.3 Software Database Architecture**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/databsediagram.JPG)
+
+The project design by using the MYSQL database and the tables are shown in figures.
+
+### **2.3.1 Table Descriptions**
+
