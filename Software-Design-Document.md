@@ -66,9 +66,9 @@ To develop this simulation, we planned to use the waterfall development methodol
 
 ### 2.2.2 Options Management
 
-**_Summary:_**The user can pause the simulation, resume the game from where it left off, change the audio settings, view the instructions, and start the game over.
+**_Summary:_** The user can pause the simulation, resume the game from where it left off, change the audio settings, view the instructions, and start the game over.
 
-**_Actor:_**HR employees
+**_Actor:_** HR employees
 
 **_Preconditions:_** The user must have started the program, logged in to the system, and selected the options button.
 
@@ -187,4 +187,28 @@ The user can exit training mode with the exit button.
 The project design by using the MYSQL database and the tables are shown in figures.
 
 ### **2.3.1 Table Descriptions**
+
+https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/playertable.JPG
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/quiz.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/quizquestion.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/quizanswer.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/take.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/takeanswer.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/admin.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/usertype.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/loginhistory.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/team.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/teammember.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/membership%20history.JPG)
 
