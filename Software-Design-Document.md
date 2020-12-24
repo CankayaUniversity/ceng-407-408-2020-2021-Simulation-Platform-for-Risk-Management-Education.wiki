@@ -220,7 +220,7 @@ The project design by using the MYSQL database and the tables are shown in figur
 
 Each box in the block diagram constitutes the components of our project. The main components of our project are its sub-components.
 
-### **3.1.1 GUI Design **
+### **3.1.1 GUI Design**
 
 Users can use and interact with the system using the GUI. Our GUI system consists of three main components. The first of these is the Main Menu. In the main menu, users can log in to the simulation using their usernames and passwords. The Game Manager page welcomes logged-in users. On this page ,users can see their own profiles and edit parts of this profile that have edit permissions. They can view the scores they receive from quizzes and the teams they are involved in. Users can start a quiz with the help of the buttons on this page and take the training mode if they want. In the Quiz Panel, users are shown questions and answers that are the content of the quiz. How the user interacts with these panels is described in the quiz design section. The options component can be accessed both on the Game Manager page and on the three modes of the simulation from the buttons in the upper-right corner of the screen. In the Options section , the user can continue the paused game, change the audio settings, start the quiz from the beginning, or display the instructions.
 
