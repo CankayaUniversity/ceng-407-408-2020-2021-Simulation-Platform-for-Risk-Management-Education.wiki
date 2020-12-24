@@ -1,11 +1,66 @@
-### **1.Introduction**
+# **1.INTRODUCTION**
 
-## **1.1 Problem Definition**
+The aim of the project is to teach the solution of these risks by considering the risks that may occur in recruitment of people working in human resources. In this way, human resource employees know how to act with the same risks in real life.
+
+## **1.1 Purpose**
+
+This SDD aims to implement the details of the project titled "HR Risk Management System with Virtual Reality Simulation".
+Users of the product are HR employees. Simulation includes the choices that employees will make to eliminate some of the risks they will face while working. We offer users an environment that contains objects from real offices that should be when recruiting in an office environment.
+The HR simulation project aims to design "teaching the risks that may arise in the recruitment process" as both a standalone application and a VR system that includes realistic scenarios. The simulation includes 3 different modes: education, office, Office Suite mode. The purpose of the Training Mode is to guide the user on how to use the simulation. In this mode, it teaches you how to choose from a few questions. If the user is playing for the first time, the simulation starts with the training mode, and if it is not the first time, they can choose one of the 3 modes instead of the training mode. The purpose of office mode is to measure risk management by asking users questions such as job instructions, duties, and responsibilities. The purpose of the office-team mode is to teach the teams, created by the manager, by playing simulation together. Assignment information is kept in each mode in the database.
+To give a better understanding, this SDD includes numerous diagrams such as activity diagram, block diagram, and UML diagram of the project.
+	
+## **1. 2 Scope**
+
+In this SDD document, it is clear and detailed how the project was designed. The simulation environment in the project and the events that occur in this created environment are created using Unreal Engine. Creating figures, organizing the educational environment ,testing where the HR employee will be subjected, and providing VR support will be provided using the Unreal Engine game engine. Unreal Engine is an open source game development engine. Unreal Engine can work with many operating systems such as Windows, Linux and IOS. Although multiple factors were effective in selecting Unreal Engine for our project, one of the most important factors was that it provided high quality graphics performance. The second most important factor is the blueprint feature that Unreal Engine provides. Thanks to this feature, we can save time and effort, and provide better access to visual debugging. Since we will use VR technology in our project, we aimed to achieve the best quality. In terms of image quality, Unreal Engine has proven itself on most platforms and devices. Rendering technology is fairly fast in Unreal Engine. Considering all the reasons mentioned, Unreal Engine was the best option for our project as a game engine.
+
+For the script part of our project , it mainly consists of C++ scripts. C++ is a high-performance ,object-oriented programming language that runs on many platforms. Because all members of our group are familiar with C++ and Unreal Engine uses the C++ language, we chose this language as the main programming language of our project.
+
+The user can use three different modes. The first mode is a kind of training mode for users who use the simulation for the first time. Users try to answer the quiz by following the instructions. The second mode is office mode. In this mode, users answer the quiz without instructions. Answer the questions they face by selecting the answer they think is correct from the answer panel. In this section , users can see their scores from the score panel. In the third mode, users can join the quiz as a team. As a team, they can view the score of the quiz they answered from the score panel. Users can edit their own profiles from the GameMaster page and view their own information.
+
+## **1.3 Glossary**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/glossary.JPG)
+
+## **1. 4 Overview of Document**
+
+The summary of our document is listed below.
+In section2, we talked about the database, its design and diagram, and explained the operation of our application and the modes available in our application.
+In Section3, we talked about our objects in our simulation in the environment design section and the user interface in our gui design section. We also talked about the sound arrangements of the application and the quizzes that are the main application of our project.
+Section 4 is about the environment. We have shown the sample outline of the environment from the prototype and have described the scenario.
+We attached our references to Section5. 
+
+## **1.5 Motivation**
+
+We are a group interested in artificial intelligence, VR simulation and Unreal Engine fields. For VR image quality, we found it appropriate to work with the Unreal engine engine in this project. We have also taken an Unreal Engine course for this project. We purchased VR glasses to include virtual reality technologies in our project.
+
+# **2. SYSTEM DESIGN AND ARCHITECTURE DESIGN**
+
+## **2.1 Simulation Design Approach**
+
+To develop this simulation, we planned to use the waterfall development methodology that allows for step-up and control. We set a schedule with deadlines for each development phase, and this project progresses one by one through the development process model phases without any disruption. Although the current stage designs, it is almost complete in this process. Our project team participates at least 4 days a week and at least 1 hour to complete these stages. The next step, the implementation part will be done through the documents we have created.
+
+### **2.1.1 Class Diagram**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/classdiagram.JPG)
+
+## **2.2 Architecture Design of Simulation**
+
+# **2.2.1 Login Management**
+**_Summary:_** This system is only used by manager and the employees working in the Human resources department. The user must login otherwise the user cannot access the application. 
+
+**_Actor:_** Manager, HR employees
+
+**_Preconditions:_** User must run the simulation.
+
+**_Basic Sequence:_**
+
+1. Users must be added to the system by the manager otherwise he/she cannot access.
+2. Users should login to the system using the given company email address  and password.
+
+**_Exception:_**  Database connection can be failed because of low bandwidth.
+
+**_Post Condition:_** There is no post condition.
+
+**_Priority:_**  High
 
 
-Learning methods used in risk management today are limited to traditional methods. According to studies, the duration and rate of memorability of many traditional education methods in the audience is quite low. The listener can remember only 10% of the information after 72 hours. When impressive photo, video and story additions are made to educational tools, this rate rises to 35-40% within 72 hours. On the other hand, when methods such as simulation, gamification and animation, which are among the most impressive methods of experiential learning, are included in the learning process, the memorability duration of knowledge can be 80% even after 6 months. This also applies to risk management training.
-
-This project aims to teach risk management to employees and interested parties through a simulation platform using innovative and modern methods. 
-
-## **1.2 Purpose**
-The main reason for creating this document is to explain the HR Risk Management System simulation with Virtual Reality Simulation. This project aims to develop an experiential learning method for business actors in risk management and increase the effectiveness and efficiency of corporate education. With this document, the purpose ,needs and solutions produced in response to these needs are explained in detail and clearly. 
