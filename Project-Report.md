@@ -1,3 +1,4 @@
+[Project Report Link](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/Project_Report1.pdf)
 # **Abstract**
 
 Currently ,risk management and control in the business sector has become an increasingly important issue, while educating and raising awareness of people on this issue is equally important. With the changing and developing world conditions, the use of state-of-the-art devices in this training process has become inevitable. In particular, it has been observed that simulations with VR plug-in are very useful and effective in this area. In our project , which aims to train human resources employees against the risks that arise, a virtual working environment has been prepared to enable users to gain real experience.
