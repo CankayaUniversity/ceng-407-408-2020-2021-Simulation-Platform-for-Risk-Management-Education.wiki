@@ -126,7 +126,7 @@ Admin can delete the team by clicking “Delete the Team Button”.
 Users can see their own team score by clicking “See the teams’ score Button”.
 
 
-### **5.2.2 Test Case**
+### **5.1.2 Test Case**
 
 -----
 
@@ -159,4 +159,70 @@ The participant can exit from training mode by clicking the exit button.
 ## **5.2.2 Test Cases**
 
 
+----
+----
+
+## **5.3 Office Mode**
+
+### **5.3.1.1 Scenario Button (OM.SB_BTN)**
+The participant can click the Scenario button to take a quiz.
+
+### **5.3.1.2 Display Score Button (OM.DSB_BTN)**
+The participant can display the scores that were taken by clicking the display score button.
+
+### **5.3.1.3 Display Options Button (OM.DOB_BTN)**
+The participant can see the options by clicking the display options button.
+
+### **5.3.1.4 Chat Box Button (OM.CB_BTN)**
+The participants see the questions inside of the chat box.
+
+### **5.3.1.5 Next Button (OM.NB_BTN)**
+The participants can pass the question by clicking the next button.
+
+### **5.3.1.6 Take Quiz Button (OM.TQB_BTN)**
+After clicking the scenario button, the participant can take a quiz by clicking the take quiz button.
+
+### **5.3.1.7 Restart Button (OM.ReB_BTN)**
+The participant can take the quiz by clicking the restart button.
+
+### **5.3.1.8 Exit Button (OM.ExB_BTN)**
+The participant can exit from current mode by clicking the exit button.
+
+## **5.3.2 Test Cases**
+---
+---
+
+## **5.4 Office-Team Mode**
+
+### **5.4.1 Subfeatures to be tested**
+
+### **5.4.1.1 Scenario Button (OTM.SB_BTN)**
+The team can click the scenario button to take a quiz.
+
+### **5.4.1.2 Take Quiz Button (OTM.TQB_BTN)**
+The team will take the quiz by clicking the take quiz button.
+
+### **5.4.1.3  Display Score Button (OTM.DSB_BTN)**
+The team can see the scores by clicking the display score button.
+
+### **5.4.1.4  Display Options Button (OTM.DOB.BTN)**
+The team can see the options by clicking the options button.
+
+### **5.4.1.5  Chat Box (OTM.CB)**
+The team will see the questions inside of the chat box and will answer by clicking by a chat box.
+
+### **5.4.1.6  Next Button (OTM.NB_BTN)**
+The team can pass the question by clicking the next button.
+
+### **5.4.1.7 Restart Button (OTM.RST_BTN)**
+The team can take a quiz again by clicking the restart button.
+
+### **5.4.1.8 Displaying Own Score Button (OTM.DOSB_BTN)**
+The participant can see their own score inside of the team by clicking the display own score button.
+
+### **5.4.1.9  Displaying Team Members Score Button (OTM.DTMSB_BTN)**
+The team can see their core by clicking the display team members' score button.
+
+
+### **5.4.2 Test Cases**
 
