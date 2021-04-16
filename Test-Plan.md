@@ -334,27 +334,32 @@ The team can see their core by clicking the display team members' score button.
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/44.jpg)
 
 ## **6.31 OM.DOB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/45.jpg)
+
 
 ## **6.32 OM.DSB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/46.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/45.jpg)
 
 ## **6.33 OM.CB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/47.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/46.jpg)
 
 ## **6.34 OM.NB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/48.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/47.jpg)
 
 ## **6.35 OM. TQB_BTN.01**
-----
-----
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/48.jpg)
+
 ## **6.36 OTM.SB_BTN.01**
-----
-----
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/49.jpg)
+
 ## **6.37 OTM.TQB_BTN.01**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/50.jpg)
 
 ## **6.38 OTM.DSB_BTN.01**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/51.jpg)
 
 ## **6.39 OTM.DOB_BTN.01**
 
