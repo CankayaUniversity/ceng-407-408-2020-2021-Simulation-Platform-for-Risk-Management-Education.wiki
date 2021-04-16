@@ -313,39 +313,38 @@ The team can see their core by clicking the display team members' score button.
 
 ## **6.24 TM .DSB_BTN.01**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/40.jpg)
 
 ## **6.25 TM.DOB_BTN.01**
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/40.jpg)
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/41.jpg)
+
 ## **6.26 TM .TQB_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/41.jpg)
+
 ## **6.27 TM .AQB_BTN.01**
------
------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/42.jpg)
+
 ## **6.28 TM .STB_BTN.01**
-----
----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/43.jpg)
+
 ## **6.29 TM .EXT_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/44.jpg)
+
 ## **6.30 OM.SB_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/45.jpg)
+
 ## **6.31 OM.DOB_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/46.jpg)
+
 ## **6.32 OM.DSB_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/47.jpg)
+
 ## **6.33 OM.CB_BTN.01**
-----
----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/48.jpg)
 
 ## **6.34 OM.NB_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/49.jpg)
+
 ## **6.35 OM. TQB_BTN.01**
 ----
 ----
