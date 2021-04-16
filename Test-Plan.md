@@ -157,7 +157,9 @@ The participant can exit from training mode by clicking the exit button.
 
 
 ## **5.2.2 Test Cases**
----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/11.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/12.jpg)
+
 
 ## **5.3 Office Mode**
 
@@ -186,7 +188,10 @@ The participant can take the quiz by clicking the restart button.
 The participant can exit from current mode by clicking the exit button.
 
 ## **5.3.2 Test Cases**
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/13.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/14.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/15.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/16.jpg)
 
 ## **5.4 Office-Team Mode**
 
@@ -221,7 +226,7 @@ The team can see their core by clicking the display team members' score button.
 
 
 ### **5.4.2 Test Cases**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/14.jpg)
+
 # **6.  Detailed Test Cases**
 
 ## **6.1 GUI.Start_BTN.01**
