@@ -1,6 +1,6 @@
 # **1. INTRODUCTION**
 
-You can access full document as pdf -> [TEST PLAN](TEST_PLAN.pdf)
+You can access full document as pdf -> [TEST PLAN](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/7aa69ae772926602cf9f2899d2fc6883106d757b/TEST_PLAN.pdf)
 ## **1.1    Version Control**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/1.jpg)
 ## **1.2 Overview**
