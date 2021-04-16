@@ -236,35 +236,29 @@ The team can see their core by clicking the display team members' score button.
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/20.jpg)
 
 ## **6.2   GUI.START_LA.01**
----
----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/21.jpg)
 
 ## **6.3 GUI.Ext_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/22.jpg)
 
 ## **6.4 GUI.FPB_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/23.jpg)
 
 ## **6.5 GUI.PAU_BTN.01**
------
------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/24.jpg)
 
 ## **6.6 GUI.CNT_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/25.jpg)
+
 ## **6.7 GUI.CVS_BTN.01**
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/26.jpg)
 
 ## **6.8 GUI.SO_BTN.01**
-----
-----
-## **6.9 GUI.DI_BTN.01**
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/27.jpg)
 
-----
-----
+## **6.9 GUI.DI_BTN.01**
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/28.jpg)
+
 ## **6.10 GUI.EXT_BTN.01**
 
 ----
