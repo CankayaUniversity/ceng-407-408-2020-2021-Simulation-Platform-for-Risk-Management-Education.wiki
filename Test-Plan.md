@@ -1,4 +1,6 @@
 # **1. INTRODUCTION**
+
+
 ## **1.1    Version Control**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/1.jpg)
 ## **1.2 Overview**
