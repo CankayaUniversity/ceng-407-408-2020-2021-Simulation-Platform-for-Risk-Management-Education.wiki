@@ -252,6 +252,7 @@ The team can see their core by clicking the display team members' score button.
 
 ## **6.7 GUI.CVS_BTN.01**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/58.jpg)
 ## **6.8 GUI.SO_BTN.01**
 
 ## **6.9 GUI.DI_BTN.01**
@@ -261,8 +262,8 @@ The team can see their core by clicking the display team members' score button.
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/27.jpg)
 
 ## **6.11 GUI.STAR_BTN.01**
-----
-----
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/59.jpg)
 
 ## **6.12 GUI.STQ_BTN.01**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/28.jpg)
@@ -314,6 +315,8 @@ The team can see their core by clicking the display team members' score button.
 ## **6.24 TM .DSB_BTN.01**
 
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/60.jpg)
+
 ## **6.25 TM.DOB_BTN.01**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/40.jpg)
 
@@ -323,6 +326,7 @@ The team can see their core by clicking the display team members' score button.
 
 ## **6.27 TM .AQB_BTN.01**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/61.jpg)
 
 ## **6.28 TM .STB_BTN.01**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/42.jpg)
@@ -335,6 +339,7 @@ The team can see their core by clicking the display team members' score button.
 
 ## **6.31 OM.DOB_BTN.01**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/62.jpg)
 
 ## **6.32 OM.DSB_BTN.01**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/45.jpg)
