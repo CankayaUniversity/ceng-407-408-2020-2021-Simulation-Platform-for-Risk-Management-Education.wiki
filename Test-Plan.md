@@ -225,13 +225,15 @@ The team can see their core by clicking the display team members' score button.
 
 
 ### **5.4.2 Test Cases**
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/16.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/17.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/18.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/19.jpg)
 
 # **6.  Detailed Test Cases**
 
 ## **6.1 GUI.Start_BTN.01**
-
-----
-----
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/20.jpg)
 
 ## **6.2   GUI.START_LA.01**
 ---
