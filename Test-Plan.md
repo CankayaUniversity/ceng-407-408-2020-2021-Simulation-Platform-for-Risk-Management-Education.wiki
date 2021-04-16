@@ -1,7 +1,6 @@
 # **1. INTRODUCTION**
 ## **1.1    Version Control**
-[link](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/1.jpg)
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/1.jpg)
 ## **1.2 Overview**
 HRSm use case: Tests will be made in accordance with the use of human resources and manager, who are the users of the specified features of SRS and SDD. 
 
