@@ -32,3 +32,10 @@
 | OM.CBQFI_BTN         |           H          |      27.05.2021      |    Dilan Çelebi      |        Pass          |The targeted questions in Quiz Five were selected.|
 | OM.N_BTN             |           H          |      27.05.2021      |    Dilan Çelebi      |        Pass          |Was passed on to the next question.|
 | OM.P_BTN             |           H          |      27.05.2021      |    Dilan Çelebi      |        Pass          |Was passed on to the previous question.|
+**# Summary of Test Cases**
+| Priority             | Number Of Test Cases | Executed             | Passed               |
+| ---------------------| ---------------------| ---------------------| ---------------------|
+| H                    |           13         |      13              |    13                |
+| M                    |           0          |      0               |    0                 |
+| L                    |           11         |      11              |    11                |
+| Total                |           24         |      24              |    24                |
