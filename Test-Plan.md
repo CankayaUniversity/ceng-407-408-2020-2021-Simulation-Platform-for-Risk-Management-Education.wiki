@@ -249,7 +249,7 @@ The user can switch to office mode with this button.
 
 # **6.  Detailed Test Cases**
 
-## **6.1  GUI.NG_BTN**
+## **6.1 GUI.NG_BTN**
 
 | TC_ID                | GUI.NG_BTN                              |
 | ---------------------| --------------------------------------- |
@@ -261,7 +261,7 @@ The user can switch to office mode with this button.
 |Setup                 | -                                       |
 |Procedure             | [A01] Click on the “New Game” button.   |
 
-## **6.2   GUI.Set_BTN**
+## **6.2 GUI.Set_BTN**
 
 | TC_ID                | GUI.Set_BTN                                                                                         |
 | ---------------------| --------------------------------------------------------------------------------------------------|
@@ -276,7 +276,7 @@ The user can switch to office mode with this button.
 |                      | [V01] Observe that the settings widget is loaded successfully and the volume settings should appear.|
 |Cleanup               | Exit                                                                                                |
 
-## **6.3  GUI.QT_BTN**
+## **6.3 GUI.QT_BTN**
 | TC_ID                | GUI.QT_BTN                                                                                          |
 | ---------------------| ----------------------------------------------------------------------------------------------------|
 | Purpose              | Opening the setting page.                                                                           |
@@ -317,3 +317,297 @@ The user can switch to office mode with this button.
 |Cleanup               | Exit                                                                                                |
 
 
+## **6.6 GUI.CVS_BTN.01**
+
+| TC_ID                | GUI.CVS_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Users can adjust volume.                                                                            |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 5 Minutes                                                                                           |
+|Dependency            | The simulation should be terminated.                                                                |
+|Setup                 | Changing the volume.                                                                                |             
+|Procedure             | [A01] Go to the simulation page.                                                                    |
+|                      | [A02] Click the “Volume Setting” button.                                                            |
+|                      | [A03] Adjust the volume.                                                                            |
+|                      | [V01]  Observe that volume adjusting is successful.                                                 |
+|Cleanup               | Return to the previous page.                                                                        |
+
+
+## **6.7 GUI.DI_BTN.01**
+
+| TC_ID                | GUI.DI_BTN.01                                                                                       |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Displays a panel which contains instructions about how to use the simulation and VR.                |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 5 Minutes                                                                                           |
+|Dependency            | Users should log in to the simulation.                                                              |
+|Setup                 | Users get information about how to use the simulation.                                              |                                      
+|Procedure             | [A01] Login to the simulation.                                                                      |
+|                      | [A02] Click “Display Instructions Button.                                                           |
+|                      | [V01] User displays the instructions.                                                               |
+|Cleanup               | Exit.                                                                                               |
+
+## **6.8 GUI.EXT_BTN.01**
+
+| TC_ID                | GUI.EXT_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Closing the current page.                                                                           |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | Users should log in to the simulation.                                                              |
+|Setup                 | Return to the main page.                                                                            |                                      
+|Procedure             | [A01] Click the options button.                                                                     |
+|                      | [A02] Click the exit button                                                                         |
+|                      | [V01] observes that  the user must return to the main page.                                         |
+|Cleanup               | Logout.                                                                                             |
+
+## **6.9 TM.DOB_BTN.01**
+
+| TC_ID                | TM.DOB_BTN.01                                                                                       |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Displaying the option panel.                                                                        |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | Simulation must be started.                                                                         |
+|Setup                 | The user must be logged in.                                                                         |  |Procedure             | [A01] Click the “Display Options Button”.                                                           |
+|                      | [V01] Option panel appears on the screen.                                                           |
+|Cleanup               | Exit.                                                                                               |
+
+## **6.10 TM.DIB_BTN**
+
+| TC_ID                | TM.DIB_BTN                                                                                          |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Displaying instructions.                                                                            |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The level should be loaded.                                                                         |
+|Setup                 | -------                                                                                             |
+|Procedure             | [A01] See the instruction button.                                                                   |
+|                      | [V01]  observes that  the instruction can be seen.                                                  |
+|Cleanup               | Logout                                                                                              |
+
+## **6.10 TM.DIB_BTN**
+
+| TC_ID                | TM.DIB_BTN                                                                                          |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Displaying instructions.                                                                            |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The level should be loaded.                                                                         |
+|Setup                 | -------                                                                                             |
+|Procedure             | [A01] See the instruction button.                                                                   |
+|                      | [V01]  observes that  the instruction can be seen.                                                  |
+|Cleanup               | Logout                                                                                              |
+
+## **6.11 TM .STB_BTN.01**
+
+| TC_ID                | TM .STB_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Skipping the training mode.                                                                         |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | Simulation must be started.                                                                         |
+|Setup                 | Users must enter training mode.                                                                     |
+|Procedure             | [A01] Enter the training mode.                                                                      |
+|                      | [A02] Click on the skip button.                                                                     |
+|                      | [V01] Observe that the skip button must work and the current page must be the mode page.            |
+|Cleanup               | Return to the main page.                                                                            |
+
+## **6.12 TM .EXT_BTN.01**
+
+| TC_ID                | TM .EXT_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Exit from the training mode.                                                                        |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | Simulation must be started.                                                                         |
+|Setup                 | Users must be entered training mode.                                                                |
+|Procedure             | [A01] Go to training mode.                                                                          |
+|                      | [A02] Click on the exit button.                                                                     |
+|                      | [V01] Observe that the skip button must work and the current page must be the main page.            |
+|Cleanup               | Return to the main page.                                                                            |
+
+## **6.13 OM.DOB_BTN.01**
+
+| TC_ID                | OM.DOB_BTN.01                                                                                       |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Access to options.                                                                                  |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | Simulation must be started.                                                                         |
+|Setup                 | Users must be entered training mode.                                                                |
+|Procedure             | [A01]Click on the options button.                                                                   |
+|                      | [V01]  Observe that the options appear on the screen                                                |
+|Cleanup               | Return to the main page.                                                                            |
+
+## **6.14 OM.QIB_BTN.01**
+
+| TC_ID                | OM.QIB_BTN.01                                                                                       |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Display the questions in the desired number.                                                        |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | The user must be in the quiz widget.                                                                |
+|Procedure             | [A01] Click on the button with the number of questions written on it.                               |
+|                      | [V01]  Observe that the desired index problem is reflected on the screen.                           |
+|Cleanup               | Return the previous situation.                                                                      |
+
+## **6.15 OM.F_BTN.01**
+
+| TC_ID                | OM.F_BTN.01                                                                                         |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Quiz finish.                                                                                        |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | The user must be in the quiz widget.                                                                |
+|Procedure             | [A01] Click on the finish button.                                                                   |
+|                      | [V01] The relevant message is listened to.                                                          |
+|Cleanup               | Return the previous situation.                                                                      |
+
+## **6.16 OM.ReB_BTN.01**
+
+| TC_ID                | OM.ReB_BTN.01                                                                                       |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Reload the current level.                                                                           |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | -                                                                                                   |
+|Procedure             | [A01]  Click on the restart button.                                                                 |
+|                      | [V01] Observe that the found level starts again.                                                    |
+|Cleanup               | Return the previous page.                                                                           |
+
+## **6.17 OM.QTB_BTN.01**
+
+| TC_ID                | OM.QTB_BTN.01                                                                                       |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Complete closure of the app.                                                                        |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started the game.                                                                |
+|Setup                 | -                                                                                                   |
+|Procedure             | [A01]Click on the quit button.                                                                      |
+|                      | [V01] Observe that the game close.                                                                  |
+|Cleanup               | Return the previous page.                                                                           |
+
+## **6.18 OM.CBWO_BTN.01**
+
+| TC_ID                | OM.CBWO_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              |   Selecting the correct option for the Quiz1.                                                       |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | The user must be in the quiz widget.                                                                |
+|Procedure             | [A01]Enter office mode.                                                                             |
+|                      | [A02] Select the correct option for the Quiz2.                                                      |
+|                      | [V01]  Observe that the button for selecting the correct option for the Quiz 1 should work.         |
+|Cleanup               | Return the previous page.                                                                           |
+
+
+## **6.19 OM.CBQT_BTN.01**
+
+| TC_ID                | OM.CBQT_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Selecting the correct option for the Quiz2.                                                         |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | The user must be in the quiz widget.                                                                |
+|Procedure             | [A01]Enter office mode.                                                                             |
+|                      | [A02]Select the correct option for the Quiz2.                                                       |
+|                      | [V01] Observe that the button for selecting the correct option for the Quiz 2 should work.          |
+|Cleanup               | Return the mode page.                                                                               |
+
+## **6.20 OM.CBQH_BTN.01**
+
+| TC_ID                | OM.CBQH_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Selecting the correct option for the Quiz3.                                                         |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | The user must be in the quiz widget.                                                                |
+|Procedure             | [A01]Enter office mode.                                                                             |
+|                      | [A02]Select the correct option for the Quiz3.                                                       |
+|                      | [V01] Observe that the button for selecting the correct option for the Quiz 3 should work.          |
+|Cleanup               | Return the mode page.                                                                               |
+
+## **6.21 OM.CBQH_BTN.01**
+
+| TC_ID                | OM.CBQH_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Selecting the correct option for the Quiz4.                                                         |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | The user must be in the quiz widget.                                                                |
+|Procedure             | [A01]Enter office mode.                                                                             |
+|                      | [A02]Select the correct option for the Quiz4.                                                       |
+|                      | [V01] Observe that the button for selecting the correct option for the Quiz 4 should work.          |
+|Cleanup               | Return the mode page.                                                                               |
+
+
+## **6.22 OM.CBQH_BTN.01**
+
+| TC_ID                | OM.CBQH_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Selecting the correct option for the Quiz5.                                                         |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | The user must be in the quiz widget.                                                                |
+|Procedure             | [A01]Enter office mode.                                                                             |
+|                      | [A02]Select the correct option for the Quiz5.                                                       |
+|                      | [V01] Observe that the button for selecting the correct option for the Quiz 5 should work.          |
+|Cleanup               | Return the mode page.                                                                               |
+
+## **6.23 OM.CBQH_BTN.01**
+
+| TC_ID                | OM.CBQH_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Moving on to the next question.                                                                     |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | The user must be in the quiz widget.                                                                |
+|Procedure             | [A01]Enter office mode.                                                                             |
+|                      | [A02] Select “Next” button.                                                                         |
+|                      | [V01] Observe that the “Next” button should work and the following question appears.                |
+|Cleanup               | Return the mode page.                                                                               |
+
+## **6.24 OM.P_BTN.01**
+
+| TC_ID                | OM.P_BTN.01                                                                                      |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Moving on to the next question.                                                                     |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The user must have started Office mode.                                                             |
+|Setup                 | The user must be in the quiz widget.                                                                |
+|Procedure             | [A01]Enter office mode.                                                                             |
+|                      | [A02] Select the “Previous” button.                                                                 |
+|                      | [V01] Observe that the “Previous” button should work and the following question appears.                |
+|Cleanup               | Return the mode page.                                                                               |
