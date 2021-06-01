@@ -1,3 +1,5 @@
+**#Individual Test Results# **
+
 | TC_ID                | Priority             | Date Run             | Run By               | Result               | Explanation          |
 | ---------------------| ---------------------| ---------------------| ---------------------| ---------------------| ---------------------|
 | GUI.NG_BTN           |           H          |      27.05.2021      |    Dilan Çelebi      |        Pass          |New game launched.
@@ -34,7 +36,7 @@
 | OM.P_BTN             |           H          |      27.05.2021      |    Dilan Çelebi      |        Pass          |Was passed on to the previous question.|
 
 
-**# Summary of Test Cases**
+**# Summary of Test Cases#**
 
 | Priority             | Number Of Test Cases | Executed             | Passed               |
 | ---------------------| ---------------------| ---------------------| ---------------------|
