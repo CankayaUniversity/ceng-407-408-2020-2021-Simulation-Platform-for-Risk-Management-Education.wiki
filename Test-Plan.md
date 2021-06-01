@@ -54,335 +54,264 @@ If the rate of the test case is less than 90%, the test is failed.
 ## **5.1    Graphical User Interface(GUI)**
 
 ### **5.1.1 Subfeatures to be tested**
+ 
+### **5.1.1.1 New Game Button (GUI.NG_BTN)**
+Participants can start a new game by clicking the “New Game Button”.
 
-### **5.1.1.1  Start Button (GUI.Start_BTN)**
-Participants can select a simulation mode with selecting the “Start” button. After the start button is selected, a panel is displayed which includes three different simulation mode buttons. If a user's first time to open  directly to the simulation, training mode will be started.
+### **5.1.1.2 Settings Button(GUI.Set_BTN)**
+Participants can change settings by clicking “Settings Button”.
 
-### **5.1.1.2  Login as Admin (GUI.Start_LA)**
-Admin have to login to the system by entering a password for being able to add/delete/change questions of the quizzes.
+### **5.1.1.3 Quit Button (GUI.QT_BTN)**
+Participants can close the application by selecting the “Quit” button.
 
-### **5.1.1.3 Exit Button (GUI.Ext_BTN)**
-Participant can close the application with selecting “Exit” button
-
-### **5.1.1.4 Forgot Password Button (GUI.FPB_BTN)**
-A random generated password will be sent by email and the current database will be refreshed.
-
-### **5.1.1.5  Pause Button (GUI.PAU_BTN)**
+### **5.1.1.4  Pause Button (GUI.PAU_BTN)**
 Users can pause simulation by clicking the “Pause” button.
 
-### **5.1.1.6 Continue Button (GUI.CNT_BTN)**
+### **5.1.1.5 Continue Button (GUI.CNT_BTN)**
 Users can continue simulation by clicking the “Continue” button. 
 
-### **5.1.1.7 Change Volume Settings Button (GUI.CVS_BTN)**
+### **5.1.1.6 Change Volume Settings Button (GUI.CVS_BTN)**
 Users can adjust volume by clicking the “Volume Setting” button.
 
-### **5.1.1.8 Start Over Button (GUI.SO_BTN)**
-Users can start over quizzes by clicking the “Start Over” button.
-
-### **5.1.1.9 Display Instructions Button (GUI.DI_BTN)**
+### **5.1.1.7 Display Instructions Button (GUI.DI_BTN)**
 Users can gain information about how to use the simulation by clicking the  “Display Instruction” button. This button displays a panel which contains instructions about how to use the simulation and VR. 
 
-### **5.1.1.10 Exit Button (GUI.Ext_BTN)**
-Participants can close the current window by selecting the “Exit” button.
-
-### **5.1.1.11 See the assignments result Button (GUI.STAR_BTN)**
-Users can see the assignment results  by clicking the “assignment result” button.
-
-### **5.1.1.12 Start the quiz Button (GUI.STQ_BTN)**
-Users can start the quiz by clicking “ Start the quiz Button”.
-
-### **5.1.1.13 See the team score that were enrolled Button (GUI.STSTWE_BTN)**
-Users can see the team score by clicking the “See the team score that were enrolled” button.
-
-### **5.1.1.14 See the teams Button (GUI.STB_BTN)**
-Admin and users can see the team members by clicking “See the teams button”.
-
-### **5.1.1.15  Add Questions Button (GUI.AQB_BTN)**
-Admin can add questions by clicking “Add Questions Button”. 
-
-### **5.1.1.16 Delete Questions Button (GUI.DQB_BTN)**
-Admin can delete questions by clicking “Delete Questions Button”.
-
-### **5.1.1.17 Update Questions Button (GUI.UQB_BTN)**
-Admin can update questions by clicking the “Update Questions” button.
-
-### **5.1.1.18 See all the score of the Participants Button(GUI.SASOP_BTN)**
-Admin can see all the score of the users by clicking the “See all Score of the Participant” button.
-
-### **5.1.1.19 Edit Button (GUI.EDT_BTN)**
-Users can edit profiles by clicking the “Edit” button.
-
-### **5.1.1.20 Edit the team Button (GUI.EDTT_BTN)**
-Admin can edit the team by clicking “Edit the Team Button”.
-
-### **5.1.1.21 Create New Team Button (GUI.CNTB_BTN)**
-Admin can create a new team by clicking “Create New Team Button”.
-
-### **5.1.1.22 Delete the Team Button (GUI.DTB_BTN)**
-Admin can delete the team by clicking “Delete the Team Button”.
-
-### **5.1.1.23 See the teams’ score Button (GUI.STSB_BTN)**
-Users can see their own team score by clicking “See the teams’ score Button”.
+### **5.1.1.8 Exit Button (GUI.Ext_BTN)**
+Participants are redirected to the main level by selecting the “Exit” button.
 
 
 ### **5.1.2 Test Case**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/3.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/4.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/5.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/6.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/7.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/8.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/9.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/10.jpg)
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|GUI.NG_BTN_BTN.01  |3.2           | H        | Click on the “New Game” button. It will start the office game mode.|
+
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|GUI.Set_BTN_BTN.01 |3.2           | H        |Click on the “Settings” button. The volume settings will appear.|
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|GUI.QT_BTN_BTN.01  |3.2           | H        |Click on the “Quit Button” button.The program will be terminated.|
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|GUI.Pau_BTN_BTN.01 |3.2           | H        |Click on the “Pause” button.The game will be stopped.|
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|GUI.CNT_BTN_BTN.01 |3.2           | H        |Click on the “Pause” button.The game will be stopped.|
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|GUI.CVS_BTN_BTN.01 |3.2           | H        |Click on the “Change Volume Settings” button. It will increase/decrease volume.|
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|GUI.DI_BTN_BTN.01  |3.2           | H        |Click on the “Display Instruction ” button. It will show the vr manual instruction.|
+
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|GUI.Ext_BTN.01     |3.2           | H        |Click on the “Exit” button, then the panel will be closed.|
+
 
 ## **5.2 Training Mode**
 
-### **5.2.1.1 Display Score Button (TM.DSB_BTN)**
-The participants can see the score of the training button.
+### **5.2.1.1 Display Options Button (TM.DOB_BTN)**
+The Participant can see the continue,pause, volume, etc clicking via Options button.
 
-### **5.2.1.2 Display Options Button (TM.DOB_BTN)**
-The Participant can see the continue, pause, volume, etc clicking via Options button.
+### **5.2.1.2 Display Instruction Button (TM.DIB_BTN)**
+Users can gain information about how to use the simulation by clicking the  “Display Instruction” button. This button displays a panel which contains instructions about how to use the simulation and VR. 
 
-### **5.2.1.3 Take Quiz Button (TM.TQB_BTN)**
-The participant can take quizzes by clicking the take quiz button.
-
-### **5.2.1.4 Answer Questions Button (TM.AQB_BTN)**
-The participant can answer the question by clicking the answer question button.
-
-### **5.2.1.5 Skip Training Button (TM.STB_BTN)**
+### **5.2.1.3 Skip Training Button (TM.STB_BTN)**
 The participant can click the skip training by clicking that button.
 
-### **5.2.1.6 Exit Button (TM.EXT_BTN)**
+### **5.2.1.4 Exit Button (TM.EXT_BTN)**
 The participant can exit from training mode by clicking the exit button.
 
 
-
 ## **5.2.2 Test Cases**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/11.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/12.jpg)
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|TM.DOB_BTN.01      |3.2           | H        |Click on the “Display Options” button, the participant will see the options panel.|
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|TM.DIB_BTN.01      |3.2           | H        |Click on the “Display Instruction ” button. It will show the vr manual instruction.|
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|TM.STB_BTN.01      |3.2           | H        |Click on the “Skip training” button, the training will be terminated and the main panel will be displayed.|
+
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|TM.EXT_BTN.01      |3.2           | H        |Click on the “Exit” button, the main panel will be displayed.|
 
 
 ## **5.3 Office Mode**
 
-### **5.3.1.1 Scenario Button (OM.SB_BTN)**
-The participant can click the Scenario button to take a quiz.
-
-### **5.3.1.2 Display Score Button (OM.DSB_BTN)**
-The participant can display the scores that were taken by clicking the display score button.
-
-### **5.3.1.3 Display Options Button (OM.DOB_BTN)**
+### **5.3.1.1 Display Options Button (OM.DOB_BTN)**
 The participant can see the options by clicking the display options button.
 
-### **5.3.1.4 Chat Box Button (OM.CB_BTN)**
-The participants see the questions inside of the chat box.
+### **5.3.1.2 Question Index Button (OM.QIB_BTN)**
+Users go to the question with the same index number with this button. 
 
-### **5.3.1.5 Next Button (OM.NB_BTN)**
-The participants can pass the question by clicking the next button.
+### **5.3.1.3   Finish Button (OM.F_BTN)**
+Users can finish the Quiz by clicking “Finish Button”.
 
-### **5.3.1.6 Take Quiz Button (OM.TQB_BTN)**
-After clicking the scenario button, the participant can take a quiz by clicking the take quiz button.
+### **5.3.1.4 Restart Button (OM.ReB_BTN)**
+Users can reload the level.
 
-### **5.3.1.7 Restart Button (OM.ReB_BTN)**
-The participant can take the quiz by clicking the restart button.
+### **5.3.1.5 Quit Button (OM.QTB_BTN)**
+Participants can close the application by selecting the “Quit” button.
 
-### **5.3.1.8 Exit Button (OM.ExB_BTN)**
-The participant can exit from current mode by clicking the exit button.
+### **5.3.1.6 Check Box Quiz One(OM.CBWO_BTN)**
+With this button, the user selects the correct option in the Quiz1.
+
+### **5.3.1.7 Check Box Quiz Two(OM.CBQT_BTN)**
+With this button, the user selects the correct option in the Quiz2.
+
+### **5.3.1.8 Check Box Quiz Three(OM.CBQH_BTN)**
+With this button, the user selects the correct option in the Quiz3.
+
+### **5.3.1.9 Check Box Quiz Four(OM.CBQF_BTN)**
+With this button, the user selects the correct option in the Quiz4.
+
+### **5.3.1.10 Check Box Quiz Five(OM.CBQFI_BTN)**
+With this button, the user selects the correct option in the Quiz5.
+
+### **5.3.1.11 Next Button (OM.N_BTN)**
+By clicking to the “Next Button”, the user can move on to the next question.
+
+### **5.3.1.12 Previous Button (OM.P_BTN)**
+By clicking to the “Previous Button”, the user can move on to the previous question.
+
+### **5.3.1.13 Switch To Office Mode (OM.SOM_BTN)**
+The user can switch to office mode with this button.
 
 ## **5.3.2 Test Cases**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/13.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/14.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/15.jpg)
 
-## **5.4 Office-Team Mode**
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.DOB_BTN.01      |3.2           | H        |Click on the “Display Option” button,  The participant can see the options.|
 
-### **5.4.1 Subfeatures to be tested**
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.QIB_BTN.01      |3.2           | H        |Click on the “Question Index” button, Users go to the question with the same index number.|
 
-### **5.4.1.1 Scenario Button (OTM.SB_BTN)**
-The team can click the scenario button to take a quiz.
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.F_BTN.01        |3.2           | H        |Click on the “Finish” button, Users can finish the Quiz.|
 
-### **5.4.1.2 Take Quiz Button (OTM.TQB_BTN)**
-The team will take the quiz by clicking the take quiz button.
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.ReB_BTN.01      |3.2           | H        |Click on the “Restart” button, users can reload the level.|
 
-### **5.4.1.3  Display Score Button (OTM.DSB_BTN)**
-The team can see the scores by clicking the display score button.
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.QTB_BTN.01      |3.2           | H        |Click on the “Quit” button, Participants can close the application.|
 
-### **5.4.1.4  Display Options Button (OTM.DOB.BTN)**
-The team can see the options by clicking the options button.
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.CBWO_BTN.01     |3.2           | H        |Click on the “Check Box Quiz One” button, the user selects the correct option in the Quiz1.|
 
-### **5.4.1.5  Chat Box (OTM.CB)**
-The team will see the questions inside of the chat box and will answer by clicking by a chat box.
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.CBQT_BTN.01     |3.2           | H        |Click on the “Check Box Quiz Two” button, the user selects the correct option in the Quiz2.|
 
-### **5.4.1.6  Next Button (OTM.NB_BTN)**
-The team can pass the question by clicking the next button.
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.CBQH_BTN.01     |3.2           | H        |Click on the “Check Box Quiz Three” button, the user selects the correct option in the Quiz3.|
 
-### **5.4.1.7 Restart Button (OTM.RST_BTN)**
-The team can take a quiz again by clicking the restart button.
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.CBQF_BTN.01     |3.2           | H        |Click on the “Check Box Quiz Four” button, the user selects the correct option in the Quiz4.|
 
-### **5.4.1.8 Displaying Own Score Button (OTM.DOSB_BTN)**
-The participant can see their own score inside of the team by clicking the display own score button.
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.CBQFI_BTN.01    |3.2           | H        |Click on the “Check Box Quiz Five” button, the user selects the correct option in the Quiz5.|
 
-### **5.4.1.9  Displaying Team Members Score Button (OTM.DTMSB_BTN)**
-The team can see their core by clicking the display team members' score button.
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.N_BTN.01        |3.2           | H        |Click on the “Next” button, the user can move on to the next question.|
 
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.P_BTN.01        |3.2           | H        |Click on the “Previous” button, the user can move on to the previous question.|
 
-### **5.4.2 Test Cases**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/16.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/17.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/18.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/19.jpg)
+| TC ID             | Requirements | Priority | Scenario Description |
+|-------------------| ------------ | ---------| -------------------- |
+|OM.SOM_BTN.01      |3.2           | H        |Click on the “Switch To Office Mode” button, the user can switch to office mode with this button.|
+
 
 # **6.  Detailed Test Cases**
 
-## **6.1 GUI.Start_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/20.jpg)
-
-## **6.2   GUI.START_LA.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/21.jpg)
-
-## **6.3 GUI.Ext_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/22.jpg)
-
-## **6.4 GUI.FPB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/23.jpg)
-
-## **6.5 GUI.PAU_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/24.jpg)
-
-## **6.6 GUI.CNT_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/25.jpg)
-
-## **6.7 GUI.CVS_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/58.jpg)
-## **6.8 GUI.SO_BTN.01**
-
-## **6.9 GUI.DI_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/26.jpg)
-
-## **6.10 GUI.EXT_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/27.jpg)
-
-## **6.11 GUI.STAR_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/59.jpg)
-
-## **6.12 GUI.STQ_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/28.jpg)
-
-## **6.13 GUI.STSTWE_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/29.jpg)
-
-## **6.14 GUI.STB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/30.jpg)
-
-## **6.15 GUI.AQB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/31.jpg)
-
-## **6.16 GUI.DQB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/32.jpg)
-
-## **6.17 GUI.UQB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/33.jpg)
-
-## **6.18 GUI.SASOP_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/34.jpg)
-
-## **6.19 GUI.EDT_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/35.jpg)
-
-## **6.20 GUI.EDTT_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/36.jpg)
-
-## **6.21 GUI.CNTB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/37.jpg)
-
-## **6.22 GUI.DTB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/38.jpg)
-
-## **6.23 GUI.STSB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/39.jpg)
-
-## **6.24 TM .DSB_BTN.01**
-
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/60.jpg)
-
-## **6.25 TM.DOB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/40.jpg)
-
-
-## **6.26 TM .TQB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/41.jpg)
-
-## **6.27 TM .AQB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/61.jpg)
-
-## **6.28 TM .STB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/42.jpg)
-
-## **6.29 TM .EXT_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/43.jpg)
-
-## **6.30 OM.SB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/44.jpg)
-
-## **6.31 OM.DOB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/62.jpg)
-
-## **6.32 OM.DSB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/45.jpg)
-
-## **6.33 OM.CB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/46.jpg)
-
-## **6.34 OM.NB_BTN.01**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/47.jpg)
-
-## **6.35 OM. TQB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/48.jpg)
-
-## **6.36 OTM.SB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/49.jpg)
-
-## **6.37 OTM.TQB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/50.jpg)
-
-## **6.38 OTM.DSB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/51.jpg)
-
-## **6.39 OTM.DOB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/52.jpg)
-## **6.40 OTM.CB.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/53.jpg)
-## **6.41 OTM.NB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/54.jpg)
-## **6.42 OTM.RST_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/55.jpg)
-## **6.43 OTM.DOSB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/57.jpg)
-## **6.44 OTM.DTMSB_BTN.01**
-
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/56.jpg)
+## **6.1  GUI.NG_BTN**
+
+| TC_ID                | GUI.NG_BTN                              |
+| ---------------------| --------------------------------------- |
+| Purpose              | Starting the quiz                       |
+|Requirements          | 3.2                                     |
+|Priority              | High                                    |
+|Estimated Time Needed | 1 Minutes                               |
+|Dependency            | Add User test cases should pass.        |
+|Setup                 | -                                       |
+|Procedure             | [A01] Click on the “New Game” button.   |
+
+## **6.2   GUI.Set_BTN**
+
+| TC_ID                | GUI.Set_BTN                                                                                         |
+| ---------------------| --------------------------------------------------------------------------------------------------|
+| Purpose              | Opening the setting page.                                                                           |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The settings page should be loaded.                                                                 |
+|Setup                 | The volume setting should be loaded.                                                                |
+|Procedure             | [A01] Go to the menu widget(buttons).                                                               |
+|                      | [A02] Click on the “Settings” buttons.                                                              |
+|                      | [V01] Observe that the settings widget is loaded successfully and the volume settings should appear.|
+|Cleanup               | Exit                                                                                                |
+
+## **6.3  GUI.QT_BTN**
+| TC_ID                | GUI.QT_BTN                                                                                          |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Opening the setting page.                                                                           |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 1 Minutes                                                                                           |
+|Dependency            | The simulation should be terminated.                                                                |
+|Setup                 | The simulation will be closed.                                                                      |
+|Procedure             | [A01]  Click the “Quit” button from the main menu.                                                  |
+|                      | [V01] The simulation program will be closed.                                                        |
+|Cleanup               | Logout and Exit                                                                                     |
+
+## **6.4 GUI.PAU_BTN.01**
+| TC_ID                | GUI.PAU_BTN                                                                                         |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Pause the simulation.                                                                               |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 5 Minutes                                                                                           |
+|Dependency            | The simulation should be terminated.                                                                |
+|Setup                 | Simulation will pause.                                                                              |
+|Procedure             | [A01]   Click the “Pause” button from the main menu.                                                |
+|                      | [V01] The simulation program will be paused.                                                        |
+|Cleanup               | Exit                                                                                                |
+
+## **6.5 GUI.CNT_BTN.01**
+
+| TC_ID                | GUI.PAU_BTN                                                                                         |
+| ---------------------| ----------------------------------------------------------------------------------------------------|
+| Purpose              | Pause the simulation.                                                                               |
+|Requirements          | 3.2                                                                                                 |
+|Priority              | High                                                                                                |
+|Estimated Time Needed | 5 Minutes                                                                                           |
+|Dependency            | The simulation should be terminated.                                                                |
+|Setup                 | Simulation will pause.                                                                              |
+|Procedure             | [A01]   Click the “Pause” button from the main menu.                                                |
+|                      | [V01] The simulation program will be paused.                                                        |
+|Cleanup               | Exit                                                                                                |
