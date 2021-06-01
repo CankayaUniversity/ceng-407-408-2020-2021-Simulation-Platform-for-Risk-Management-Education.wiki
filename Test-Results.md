@@ -1,4 +1,4 @@
-** Individual Test Results  **
+**Individual Test Results**
 
 | TC_ID                | Priority             | Date Run             | Run By               | Result               | Explanation          |
 | ---------------------| ---------------------| ---------------------| ---------------------| ---------------------| ---------------------|
