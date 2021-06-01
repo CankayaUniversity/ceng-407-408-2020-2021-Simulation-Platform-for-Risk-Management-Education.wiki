@@ -1,6 +1,6 @@
 # **1. INTRODUCTION**
 
-You can access full document as pdf -> [TEST PLAN](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/7aa69ae772926602cf9f2899d2fc6883106d757b/TEST_PLAN.pdf)
+You can access full document as pdf -> [TEST PLAN]()
 ## **1.1    Version Control**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/1.jpg)
 ## **1.2 Overview**
@@ -9,8 +9,11 @@ HRSm use case: Tests will be made in accordance with the use of human resources 
 ## **1.3 Scope**
 This document includes the test plan corresponding to the test plan of use cases, test design specifications and test cases.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/2.jpg)
-
+| Acronym              | Definition                                      |
+| ---------------------| ------------------------------------------------|
+| GUI                  | Graphical User Interface (GUI)                  |
+|TM                    | Training Mode                                   |
+|OM                    | Office Mode                                     |
 # **2. FEATURES TO BE TESTED**
 
 This section lists and gives a brief description of all the  components to be tested such as animations, widgets,buttons etc. For each component there will be a Test Design Specification added at the end of this document.
