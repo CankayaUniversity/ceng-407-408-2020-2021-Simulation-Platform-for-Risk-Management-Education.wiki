@@ -304,14 +304,16 @@ The user can switch to office mode with this button.
 
 ## **6.5 GUI.CNT_BTN.01**
 
-| TC_ID                | GUI.PAU_BTN                                                                                         |
+| TC_ID                | GUI.CNT_BTN.01                                                                                      |
 | ---------------------| ----------------------------------------------------------------------------------------------------|
-| Purpose              | Pause the simulation.                                                                               |
+| Purpose              | Simulation will continue.                                                                           |
 |Requirements          | 3.2                                                                                                 |
 |Priority              | High                                                                                                |
 |Estimated Time Needed | 5 Minutes                                                                                           |
 |Dependency            | The simulation should be terminated.                                                                |
-|Setup                 | Simulation will pause.                                                                              |
-|Procedure             | [A01]   Click the “Pause” button from the main menu.                                                |
-|                      | [V01] The simulation program will be paused.                                                        |
+|Setup                 | Users can adjust volume by clicking the “Volume Setting” button.                                    |             
+|Procedure             | [A01]Click the “Continue” button from the main menu.                                                |
+|                      | [V01]  The simulation program will continue.                                                        |
 |Cleanup               | Exit                                                                                                |
+
+
