@@ -2,7 +2,7 @@
 
 You can access full document as pdf -> [TEST PLAN]()
 ## **1.1    Version Control**
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/1.jpg)
+![](file:///C:/Users/HP-OMEN/Downloads/TEST_PLAN.pdf)
 ## **1.2 Overview**
 HRSm use case: Tests will be made in accordance with the use of human resources and manager, who are the users of the specified features of SRS and SDD. 
 
