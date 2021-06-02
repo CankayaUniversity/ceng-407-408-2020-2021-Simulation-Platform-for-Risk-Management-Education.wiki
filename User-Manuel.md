@@ -43,3 +43,6 @@ The game start with the below level. User firstly listen the requirements.
 * The quiz widgets includes the check box. The questions should be answered by clicking the check box.
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/m2.jpg)
 
+1. Quiz widgets includes next,back buttons..
+2. Quiz widgets includes the finish buttons that has guided secretary voice.
+3. Quiz widgets includes questions numbers that opens the next questions.
