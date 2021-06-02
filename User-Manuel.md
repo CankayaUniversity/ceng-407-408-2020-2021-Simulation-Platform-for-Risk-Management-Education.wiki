@@ -1,1 +1,1 @@
-User Manuel
+HRSim User Manual
