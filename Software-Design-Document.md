@@ -39,7 +39,7 @@ We are a group interested in artificial intelligence, VR simulation and Unreal E
 To develop this simulation, we planned to use the waterfall development methodology that allows for step-up and control. We set a schedule with deadlines for each development phase, and this project progresses one by one through the development process model phases without any disruption. Although the current stage designs, it is almost complete in this process. Our project team participates at least 4 days a week and at least 1 hour to complete these stages. The next step, the implementation part will be done through the documents we have created.
 
 ### **2.1.1 Class Diagram**
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/classdi.png)
 ## **2.2 Architecture Design of Simulation**
 
 ### **2.2.2 Options Management**
