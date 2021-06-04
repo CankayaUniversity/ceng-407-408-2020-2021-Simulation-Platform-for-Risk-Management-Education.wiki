@@ -20,7 +20,7 @@ In this platform, human resources employees try to answer the questions containe
 **HR**: Human Resource
 **HR Employees**: Human Resource Employees
 
-## **1.5 References **
+## **1.5 References**
 _[1] IEEE Std 830-1998: IEEE Recommended Practice for Software Requirements Specifications. [Online]“http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SRS-ieee-830-1998.pdf” _
 
 ## **1.6 Overview of the document**
@@ -41,8 +41,8 @@ In our simulation project, there are two modes: training and office mode. It is 
 For developing the project, we have planned to use a Waterfall development methodology where stakeholders and our advisor requirements are gathered at the beginning of the project. This methodology is used for long-term and structured projects because requirements  have already been determined, the product has been defined, and the resources to be used are specified already. 
 There are some advantages of a Waterfall that is one of the easiest models to manage, because of its nature, each phase is already defined and has terminated. It relies on teams following a sequence of steps. Before the next steps of development, each step must be done.  For our project, another benefit is that when the product is ready, the product can be delivered to the user without any changes.
 
-## 2.2 User Characteristics
-### 2.2.1 HR Employees
+## **2.2 User Characteristics**
+### **2.2.1 HR Employees**
 
 Employees must be an employee in the department of HR.
 Since the simulation language is Turkish, employees should understand and read the Turkish language.
@@ -74,9 +74,7 @@ Whole of the users will see the same page when they enter the simulation. On thi
 
 Later on the entry page, users will see the interface. This interface includes different tabs according to their role types. These tabs can be named as;New Game Tab,Continue Tab,Change Volume Tab,Exit Tab. These tabs can be explained in detail as:
 
-FIGURE 1
-
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/giri%C5%9F.jpeg)
 ### **3.1.1.1 New Game Tab**
 With this tab, the user can start a new game.
 ### **3.1.1.2 Continue Tab**
@@ -111,8 +109,8 @@ Buttons:
 
 
 Diagram:
-figure3
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/fig1.png)
 
 **Brief Description:**
 -----------------------
@@ -134,7 +132,7 @@ Step by Step Description:
 **Buttons:**
 
 * _Display Options_
-* _Answer Questions_
+* _Go back to main menu_
 * _Skip Training_
 * _Exit_
 
@@ -142,6 +140,8 @@ Step by Step Description:
 	
 **Diagram:**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/fig2.png)
+Figure 2
 
 ### **Brief Description:**
 This mode is intended to teach office mode for users who have not used the simulation before or want to remember how to use it. There will be a preview of the quiz that the user will be subject to and how to use the application with instructions will be explained. In the preview of the quiz, the user will try to answer the questions asked to her/him with instructions.
@@ -171,6 +171,7 @@ This mode is intended to teach office mode for users who have not used the simul
 
 **Diagram:**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/fig3.png)
 
 **Figure 7: Office Use Case**
 
