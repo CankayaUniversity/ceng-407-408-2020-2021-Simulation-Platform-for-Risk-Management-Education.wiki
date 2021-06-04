@@ -104,10 +104,6 @@ To develop this simulation, we planned to use the waterfall development methodol
 
 **_Priority_**: High
 
-
-### **2.3.1 Table Descriptions**
-
-
 # **3. USE CASE REALIZATIONS**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/main/usecase.png)
@@ -126,7 +122,7 @@ There is just one specific environment, in which the game takes place is the sam
 
 In the simulation, it is aimed to increase the reality with sound effect.There are some sound effects during the quiz.
 
-### **3.1.4 Quiz Design **
+### **3.1.4 Quiz Design**
 
 In quizzes, questions are designed to teach managing risks by coming up with an algorithm we have determined, not sequentially. The questions have different score values with different fields. Therefore, users are scored with different solutions according to the risks they take. The answers to the questions can also be of different types such as true / false or alternative. The panel includes answers and also users can see scores from the score panel.
 
