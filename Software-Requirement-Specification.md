@@ -11,10 +11,10 @@ This project aims to teach risk management to employees and interested parties t
 
 The main reason for creating this document is to explain the HR Risk Management System simulation with Virtual Reality Simulation. This project aims to develop an experiential learning method for business actors in risk management and increase the effectiveness and efficiency of corporate education. With this document, the purpose ,needs and solutions produced in response to these needs are explained in detail and clearly. 
 
-## **1.3 Scope of Project **
+## **1.3 Scope of Project**
 This paper aims to clearly explain the project HR Simulation Platform for Risk Management Education Project. It basically includes the requirements scores received by users, and evaluating human resource employees’ performance. 
 In this platform, human resources employees try to answer the questions contained in the simulation correctly by starting the simulation. At the end of the game, the user's score is determined according to the answers they answer and the scores of the questions. If she/he can reach a certain score, she/he can move from the level where she/he is located to the next level.
-1.4 Definitions,Acronyms, and Abbreviations (Glossary)
+## **1.4 Definitions,Acronyms, and Abbreviations (Glossary)**
 
 **SRS**: Software Requirements Specification
 **HR**: Human Resource
