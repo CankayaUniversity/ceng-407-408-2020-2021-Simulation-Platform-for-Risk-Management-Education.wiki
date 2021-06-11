@@ -1,1 +1,2 @@
 ### _**PROJECT POSTER PAGE**_
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Simulation-Platform-for-Risk-Management-Education/blob/791e289fe38e6834806d6f3cd9d461f37b55d385/Project_Poster.pptx.png)
